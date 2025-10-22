@@ -1,0 +1,1001 @@
+service_date,patient_id,call_type,mileage,billed_amount,insurance_payment,patient_payment_due,collected_amount,collection_status,hardship_flag,hipaa_compliant
+01/01/2024,0PAT_0,Advanced Life Support,44,1510,755,755,1306,Paid,True,True
+01/02/2024,0PAT_1,Advanced Life Support,29,1358,690,668,1178,Paid,True,True
+01/02/2024,0PAT_2,Basic Life Support,11,792,452,340,689,Paid,True,True
+01/02/2024,0PAT_3,Advanced Life Support,37,1440,720,720,1236,Paid,True,False
+01/03/2024,0PAT_4,Basic Life Support,26,972,600,372,877,Paid,True,True
+01/03/2024,0PAT_5,Advanced Life Support,25,1310,733,577,1133,Paid,True,True
+01/03/2024,0PAT_6,Advanced Life Support,19,1238,619,619,0,Unpaid,False,True
+01/04/2024,0PAT_7,Basic Life Support,44,1160,580,580,1035,Paid,True,False
+01/04/2024,0PAT_8,Transport,11,592,296,296,300,Partial,True,True
+01/06/2024,0PAT_9,Basic Life Support,32,1040,583,457,376,Partial,True,True
+01/06/2024,PAT_10,Advanced Life Support,32,1390,736,654,1211,Paid,True,True
+01/06/2024,PAT_11,Advanced Life Support,17,1214,634,580,1107,Paid,True,True
+01/09/2024,PAT_12,Advanced Life Support,29,1358,730,628,1131,Paid,True,True
+01/09/2024,PAT_13,Transport,39,910,455,455,783,Paid,True,True
+01/09/2024,PAT_14,Transport,47,990,549,441,0,Unpaid,True,True
+01/10/2024,PAT_15,Transport,31,830,439,391,767,Paid,True,True
+01/10/2024,PAT_16,Transport,24,748,427,321,689,Paid,True,True
+01/10/2024,PAT_17,Basic Life Support,12,804,454,350,717,Paid,True,True
+01/11/2024,PAT_18,Advanced Life Support,30,1370,744,626,1219,Paid,True,True
+01/12/2024,PAT_19,Basic Life Support,21,912,563,349,0,Unpaid,True,True
+01/12/2024,PAT_20,Basic Life Support,27,984,492,492,812,Paid,True,True
+01/12/2024,PAT_21,Transport,39,910,562,348,800,Paid,True,True
+01/13/2024,PAT_22,Advanced Life Support,17,1214,750,464,1158,Paid,True,True
+01/13/2024,PAT_23,Basic Life Support,19,888,462,426,411,Partial,True,True
+01/13/2024,PAT_24,Basic Life Support,28,996,549,447,870,Paid,True,True
+01/14/2024,PAT_25,Transport,23,736,368,368,641,Paid,True,True
+01/14/2024,PAT_26,Basic Life Support,18,876,445,431,0,Unpaid,False,True
+01/15/2024,PAT_27,Basic Life Support,45,1170,613,557,972,Paid,True,True
+01/15/2024,PAT_28,Advanced Life Support,31,1380,765,615,1212,Paid,True,True
+01/17/2024,PAT_29,Advanced Life Support,26,1322,729,593,0,Unpaid,True,True
+01/17/2024,PAT_30,Basic Life Support,27,984,495,489,891,Paid,True,True
+01/18/2024,PAT_31,Basic Life Support,50,1220,626,594,1007,Paid,True,True
+01/18/2024,PAT_32,Advanced Life Support,34,1410,871,539,1341,Paid,True,True
+01/18/2024,PAT_33,Basic Life Support,35,1070,535,535,396,Partial,True,True
+01/20/2024,PAT_34,Basic Life Support,9,768,384,384,662,Paid,True,True
+01/22/2024,PAT_35,Basic Life Support,40,1120,640,480,989,Paid,False,True
+01/23/2024,PAT_36,Basic Life Support,22,924,483,441,779,Paid,True,True
+01/23/2024,PAT_37,Transport,41,930,471,459,853,Paid,True,True
+01/24/2024,PAT_38,Transport,16,652,354,298,0,Unpaid,True,True
+01/27/2024,PAT_39,Advanced Life Support,46,1530,765,765,1373,Paid,True,True
+01/28/2024,PAT_40,Advanced Life Support,25,1310,697,613,1089,Paid,True,True
+01/28/2024,PAT_41,Basic Life Support,17,864,494,370,268,Partial,True,True
+01/29/2024,PAT_42,Advanced Life Support,24,1298,802,496,660,Partial,True,True
+01/29/2024,PAT_43,Basic Life Support,10,780,428,352,0,Unpaid,False,True
+01/29/2024,PAT_44,Basic Life Support,24,948,474,474,785,Paid,True,True
+01/30/2024,PAT_45,Basic Life Support,19,888,444,444,814,Paid,True,True
+01/31/2024,PAT_46,Advanced Life Support,10,1130,589,541,942,Paid,True,True
+01/31/2024,PAT_47,Advanced Life Support,31,1380,725,655,1201,Paid,False,True
+02/02/2024,PAT_48,Advanced Life Support,40,1470,735,735,424,Partial,True,True
+02/02/2024,PAT_49,Basic Life Support,25,960,488,472,818,Paid,True,False
+02/03/2024,PAT_50,Advanced Life Support,42,1490,769,721,1256,Paid,True,True
+02/03/2024,PAT_51,Advanced Life Support,16,1202,683,519,0,Unpaid,True,True
+02/03/2024,PAT_52,Advanced Life Support,33,1400,769,631,596,Partial,True,True
+02/05/2024,PAT_53,Transport,12,604,303,301,552,Paid,True,True
+02/05/2024,PAT_54,Advanced Life Support,46,1530,945,585,1440,Paid,True,True
+02/05/2024,PAT_55,Basic Life Support,18,876,438,438,760,Paid,True,True
+02/07/2024,PAT_56,Basic Life Support,15,840,439,401,755,Paid,True,True
+02/08/2024,PAT_57,Basic Life Support,25,960,537,423,406,Partial,True,True
+02/08/2024,PAT_58,Basic Life Support,32,1040,520,520,348,Partial,False,True
+02/08/2024,PAT_59,Basic Life Support,30,1020,565,455,895,Paid,True,True
+02/09/2024,PAT_60,Advanced Life Support,31,1380,729,651,474,Partial,True,True
+02/10/2024,PAT_61,Advanced Life Support,50,1570,785,785,1310,Paid,True,True
+02/10/2024,PAT_62,Advanced Life Support,15,1190,595,595,1088,Paid,True,True
+02/10/2024,PAT_63,Basic Life Support,16,852,438,414,726,Paid,True,True
+02/11/2024,PAT_64,Transport,37,890,509,381,824,Paid,True,True
+02/11/2024,PAT_65,Basic Life Support,50,1220,610,610,534,Partial,True,True
+02/13/2024,PAT_66,Transport,13,616,308,308,531,Paid,True,False
+02/14/2024,PAT_67,Advanced Life Support,49,1560,963,597,0,Unpaid,True,True
+02/14/2024,PAT_68,Advanced Life Support,10,1130,565,565,933,Paid,True,True
+02/16/2024,PAT_69,Advanced Life Support,9,1118,690,428,0,Unpaid,True,False
+02/16/2024,PAT_70,Basic Life Support,28,996,565,431,915,Paid,True,True
+02/18/2024,PAT_71,Basic Life Support,14,828,414,414,273,Partial,True,True
+02/18/2024,PAT_72,Advanced Life Support,23,1286,643,643,1131,Paid,True,True
+02/19/2024,PAT_73,Transport,23,736,454,282,704,Paid,True,True
+02/19/2024,PAT_74,Basic Life Support,23,936,528,408,0,Unpaid,True,True
+02/19/2024,PAT_75,Advanced Life Support,23,1286,714,572,0,Unpaid,True,True
+02/20/2024,PAT_76,Transport,10,580,291,289,512,Paid,True,True
+02/21/2024,PAT_77,Basic Life Support,25,960,480,480,822,Paid,True,True
+02/21/2024,PAT_78,Basic Life Support,25,960,480,480,853,Paid,True,True
+02/23/2024,PAT_79,Basic Life Support,21,912,493,419,785,Paid,True,False
+02/24/2024,PAT_80,Transport,29,808,499,309,733,Paid,False,True
+02/24/2024,PAT_81,Advanced Life Support,35,1420,710,710,1168,Paid,True,True
+02/28/2024,PAT_82,Advanced Life Support,43,1500,801,699,1269,Paid,False,True
+02/28/2024,PAT_83,Basic Life Support,33,1050,530,520,0,Unpaid,True,False
+02/28/2024,PAT_84,Advanced Life Support,10,1130,624,506,952,Paid,True,True
+03/02/2024,PAT_85,Basic Life Support,30,1020,597,423,509,Partial,True,True
+03/03/2024,PAT_86,Transport,37,890,481,409,848,Paid,True,True
+03/03/2024,PAT_87,Advanced Life Support,12,1154,672,482,1062,Paid,True,True
+03/03/2024,PAT_88,Advanced Life Support,26,1322,761,561,0,Unpaid,True,True
+03/04/2024,PAT_89,Advanced Life Support,11,1142,676,466,1035,Paid,True,True
+03/04/2024,PAT_90,Basic Life Support,18,876,482,394,0,Unpaid,True,True
+03/06/2024,PAT_91,Transport,19,688,470,218,653,Paid,True,True
+03/07/2024,PAT_92,Advanced Life Support,23,1286,755,531,0,Unpaid,True,True
+03/07/2024,PAT_93,Advanced Life Support,22,1274,676,598,1175,Paid,False,True
+03/07/2024,PAT_94,Basic Life Support,27,984,598,386,571,Partial,True,True
+03/10/2024,PAT_95,Advanced Life Support,12,1154,651,503,1079,Paid,True,True
+03/10/2024,PAT_96,Advanced Life Support,16,1202,820,382,0,Unpaid,False,True
+03/11/2024,PAT_97,Basic Life Support,22,924,524,400,0,Unpaid,True,False
+03/12/2024,PAT_98,Advanced Life Support,6,1082,624,458,1027,Paid,True,True
+03/14/2024,PAT_99,Advanced Life Support,17,1214,670,544,0,Unpaid,True,True
+03/14/2024,PAT_100,Basic Life Support,35,1070,648,422,1023,Paid,False,True
+03/14/2024,PAT_101,Advanced Life Support,26,1322,902,420,0,Unpaid,True,True
+03/15/2024,PAT_102,Advanced Life Support,10,1130,650,480,1079,Paid,True,True
+03/16/2024,PAT_103,Advanced Life Support,10,1130,682,448,0,Unpaid,True,True
+03/16/2024,PAT_104,Transport,39,910,526,384,462,Partial,True,False
+03/17/2024,PAT_105,Advanced Life Support,13,1166,693,473,1140,Paid,True,True
+03/17/2024,PAT_106,Basic Life Support,37,1090,669,421,574,Partial,True,True
+03/18/2024,PAT_107,Basic Life Support,12,804,549,255,0,Unpaid,True,True
+03/20/2024,PAT_108,Basic Life Support,27,984,600,384,956,Paid,False,True
+03/20/2024,PAT_109,Transport,46,980,565,415,952,Paid,False,True
+03/21/2024,PAT_110,Advanced Life Support,20,1250,853,397,0,Unpaid,True,True
+03/21/2024,PAT_111,Advanced Life Support,17,1214,702,512,1096,Paid,True,True
+03/21/2024,PAT_112,Advanced Life Support,13,1166,617,549,527,Partial,True,True
+03/22/2024,PAT_113,Transport,34,860,587,273,845,Paid,True,True
+03/23/2024,PAT_114,Advanced Life Support,22,1274,749,525,1204,Paid,True,True
+03/23/2024,PAT_115,Basic Life Support,31,1030,559,471,0,Unpaid,True,True
+03/23/2024,PAT_116,Transport,33,850,456,394,762,Paid,True,True
+03/24/2024,PAT_117,Advanced Life Support,26,1322,767,555,1256,Paid,True,True
+03/24/2024,PAT_118,Basic Life Support,10,780,416,364,676,Paid,True,True
+03/25/2024,PAT_119,Basic Life Support,28,996,618,378,0,Unpaid,True,True
+03/25/2024,PAT_120,Basic Life Support,17,864,530,334,795,Paid,True,True
+03/27/2024,PAT_121,Basic Life Support,16,852,466,386,812,Paid,True,True
+03/29/2024,PAT_122,Advanced Life Support,19,1238,682,556,675,Partial,True,True
+03/29/2024,PAT_123,Advanced Life Support,23,1286,878,408,646,Partial,True,True
+03/31/2024,PAT_124,Advanced Life Support,33,1400,956,444,1388,Paid,True,True
+04/03/2024,PAT_125,Advanced Life Support,18,1226,837,389,1210,Paid,True,True
+04/04/2024,PAT_126,Advanced Life Support,41,1480,849,631,1351,Paid,True,False
+04/06/2024,PAT_127,Basic Life Support,10,780,431,349,221,Partial,True,True
+04/06/2024,PAT_128,Basic Life Support,39,1110,758,352,0,Unpaid,True,True
+04/06/2024,PAT_129,Basic Life Support,26,972,555,417,0,Unpaid,True,True
+04/08/2024,PAT_130,Advanced Life Support,9,1118,667,451,1090,Paid,True,True
+04/08/2024,PAT_131,Advanced Life Support,24,1298,886,412,1257,Paid,True,True
+04/09/2024,PAT_132,Advanced Life Support,43,1500,1024,476,1423,Paid,True,True
+04/10/2024,PAT_133,Advanced Life Support,33,1400,774,626,1321,Paid,True,True
+04/10/2024,PAT_134,Transport,13,616,420,196,0,Unpaid,True,False
+04/10/2024,PAT_135,Transport,7,544,371,173,227,Partial,True,True
+04/14/2024,PAT_136,Advanced Life Support,13,1166,796,370,1131,Paid,False,True
+04/14/2024,PAT_137,Transport,26,772,416,356,679,Paid,True,True
+04/16/2024,PAT_138,Advanced Life Support,8,1106,639,467,0,Unpaid,True,True
+04/16/2024,PAT_139,Transport,21,712,429,283,0,Unpaid,True,True
+04/17/2024,PAT_140,Advanced Life Support,25,1310,817,493,1206,Paid,True,True
+04/18/2024,PAT_141,Basic Life Support,37,1090,646,444,641,Partial,True,True
+04/18/2024,PAT_142,Advanced Life Support,41,1480,782,698,1350,Paid,True,True
+04/19/2024,PAT_143,Transport,16,652,355,297,0,Unpaid,True,True
+04/19/2024,PAT_144,Advanced Life Support,10,1130,673,457,1007,Paid,True,True
+04/20/2024,PAT_145,Advanced Life Support,9,1118,763,355,0,Unpaid,True,True
+04/20/2024,PAT_146,Advanced Life Support,21,1262,861,401,1235,Paid,True,True
+04/20/2024,PAT_147,Advanced Life Support,19,1238,757,481,1140,Paid,True,True
+04/21/2024,PAT_148,Basic Life Support,7,744,508,236,408,Partial,True,True
+04/21/2024,PAT_149,Advanced Life Support,24,1298,804,494,1277,Paid,True,True
+04/21/2024,PAT_150,Basic Life Support,19,888,552,336,0,Unpaid,False,True
+04/22/2024,PAT_151,Advanced Life Support,43,1500,818,682,1428,Paid,True,True
+04/22/2024,PAT_152,Basic Life Support,32,1040,639,401,384,Partial,True,True
+04/22/2024,PAT_153,Basic Life Support,23,936,584,352,343,Partial,True,False
+04/23/2024,PAT_154,Basic Life Support,19,888,606,282,835,Paid,True,True
+04/23/2024,PAT_155,Advanced Life Support,38,1450,810,640,566,Partial,True,True
+04/27/2024,PAT_156,Advanced Life Support,22,1274,740,534,1140,Paid,True,True
+04/27/2024,PAT_157,Basic Life Support,26,972,591,381,919,Paid,True,True
+04/27/2024,PAT_158,Advanced Life Support,13,1166,702,464,1057,Paid,True,True
+04/28/2024,PAT_159,Transport,27,784,479,305,737,Paid,False,True
+04/28/2024,PAT_160,Advanced Life Support,39,1460,915,545,1442,Paid,True,True
+04/30/2024,PAT_161,Advanced Life Support,40,1470,910,560,1423,Paid,True,True
+04/30/2024,PAT_162,Advanced Life Support,28,1346,833,513,567,Partial,True,True
+05/03/2024,PAT_163,Transport,25,760,424,336,676,Paid,True,True
+05/03/2024,PAT_164,Basic Life Support,23,936,513,423,831,Paid,True,True
+05/03/2024,PAT_165,Advanced Life Support,18,1226,714,512,1109,Paid,False,True
+05/04/2024,PAT_166,Advanced Life Support,42,1490,881,609,1331,Paid,True,True
+05/04/2024,PAT_167,Advanced Life Support,38,1450,869,581,1363,Paid,True,True
+05/05/2024,PAT_168,Transport,14,628,322,306,169,Partial,True,True
+05/05/2024,PAT_169,Basic Life Support,28,996,539,457,938,Paid,True,True
+05/05/2024,PAT_170,Advanced Life Support,8,1106,719,387,1075,Paid,True,True
+05/09/2024,PAT_171,Advanced Life Support,32,1390,702,688,1298,Paid,True,True
+05/09/2024,PAT_172,Advanced Life Support,32,1390,717,673,1218,Paid,True,True
+05/10/2024,PAT_173,Basic Life Support,19,888,577,311,867,Paid,True,True
+05/10/2024,PAT_174,Advanced Life Support,17,1214,690,524,312,Partial,True,True
+05/10/2024,PAT_175,Basic Life Support,17,864,488,376,368,Partial,True,True
+05/13/2024,PAT_176,Transport,17,664,366,298,624,Paid,True,True
+05/15/2024,PAT_177,Advanced Life Support,44,1510,816,694,1335,Paid,True,True
+05/15/2024,PAT_178,Basic Life Support,37,1090,551,539,996,Paid,True,True
+05/15/2024,PAT_179,Advanced Life Support,13,1166,649,517,0,Unpaid,True,True
+05/16/2024,PAT_180,Basic Life Support,38,1100,644,456,1000,Paid,True,True
+05/17/2024,PAT_181,Transport,28,796,426,370,700,Paid,True,True
+05/18/2024,PAT_182,Transport,20,700,373,327,660,Paid,True,True
+05/19/2024,PAT_183,Advanced Life Support,12,1154,625,529,1087,Paid,False,False
+05/19/2024,PAT_184,Basic Life Support,24,948,497,451,853,Paid,True,True
+05/20/2024,PAT_185,Basic Life Support,27,984,525,459,840,Paid,True,True
+05/21/2024,PAT_186,Advanced Life Support,38,1450,748,702,574,Partial,True,True
+05/22/2024,PAT_187,Advanced Life Support,22,1274,742,532,1178,Paid,True,True
+05/25/2024,PAT_188,Advanced Life Support,23,1286,684,602,1104,Paid,False,True
+05/26/2024,PAT_189,Basic Life Support,12,804,523,281,736,Paid,True,True
+05/26/2024,PAT_190,Transport,19,688,385,303,598,Paid,True,True
+05/26/2024,PAT_191,Transport,14,628,331,297,570,Paid,True,True
+05/27/2024,PAT_192,Basic Life Support,12,804,462,342,717,Paid,True,True
+05/28/2024,PAT_193,Transport,18,676,357,319,615,Paid,False,True
+06/02/2024,PAT_194,Advanced Life Support,31,1380,695,685,671,Partial,True,True
+06/03/2024,PAT_195,Basic Life Support,26,972,489,483,856,Paid,False,True
+06/03/2024,PAT_196,Basic Life Support,19,888,447,441,772,Paid,True,True
+06/04/2024,PAT_197,Basic Life Support,17,864,471,393,740,Paid,True,True
+06/04/2024,PAT_198,Advanced Life Support,40,1470,824,646,1361,Paid,True,True
+06/04/2024,PAT_199,Transport,38,900,585,315,871,Paid,True,True
+06/05/2024,PAT_200,Advanced Life Support,44,1510,837,673,1396,Paid,True,True
+06/05/2024,PAT_201,Transport,10,580,337,243,531,Paid,True,True
+06/06/2024,PAT_202,Advanced Life Support,26,1322,729,593,1179,Paid,True,True
+06/07/2024,PAT_203,Advanced Life Support,32,1390,702,688,762,Partial,False,True
+06/08/2024,PAT_204,Advanced Life Support,14,1178,674,504,1068,Paid,True,True
+06/08/2024,PAT_205,Basic Life Support,12,804,443,361,686,Paid,True,True
+06/10/2024,PAT_206,Basic Life Support,20,900,457,443,784,Paid,True,True
+06/11/2024,PAT_207,Advanced Life Support,35,1420,923,497,1298,Paid,True,True
+06/13/2024,PAT_208,Basic Life Support,13,816,460,356,703,Paid,True,True
+06/13/2024,PAT_209,Advanced Life Support,28,1346,723,623,1152,Paid,True,True
+06/16/2024,PAT_210,Basic Life Support,27,984,640,344,349,Partial,False,True
+06/17/2024,PAT_211,Basic Life Support,17,864,510,354,827,Paid,True,True
+06/18/2024,PAT_212,Basic Life Support,16,852,554,298,811,Paid,True,True
+06/18/2024,PAT_213,Basic Life Support,17,864,516,348,774,Paid,True,True
+06/19/2024,PAT_214,Basic Life Support,41,1130,667,463,996,Paid,True,True
+06/19/2024,PAT_215,Basic Life Support,24,948,555,393,844,Paid,True,True
+06/20/2024,PAT_216,Advanced Life Support,29,1358,782,576,1185,Paid,True,True
+06/20/2024,PAT_217,Basic Life Support,30,1020,560,460,0,Unpaid,False,True
+06/21/2024,PAT_218,Advanced Life Support,21,1262,691,571,493,Partial,True,True
+06/21/2024,PAT_219,Advanced Life Support,17,1214,641,573,1119,Paid,True,True
+06/22/2024,PAT_220,Advanced Life Support,26,1322,740,582,759,Partial,False,True
+06/22/2024,PAT_221,Basic Life Support,41,1130,625,505,986,Paid,True,True
+06/22/2024,PAT_222,Basic Life Support,16,852,554,298,365,Partial,True,True
+06/23/2024,PAT_223,Basic Life Support,23,936,608,328,850,Paid,True,True
+06/24/2024,PAT_224,Transport,28,796,471,325,755,Paid,True,True
+06/24/2024,PAT_225,Advanced Life Support,20,1250,644,606,609,Partial,True,True
+06/24/2024,PAT_226,Transport,24,748,423,325,708,Paid,False,True
+06/25/2024,PAT_227,Basic Life Support,15,840,444,396,711,Paid,True,True
+06/25/2024,PAT_228,Basic Life Support,23,936,472,464,812,Paid,True,True
+06/26/2024,PAT_229,Advanced Life Support,22,1274,686,588,0,Unpaid,True,True
+06/26/2024,PAT_230,Basic Life Support,11,792,454,338,345,Partial,True,True
+06/26/2024,PAT_231,Advanced Life Support,34,1410,760,650,1274,Paid,True,True
+06/27/2024,PAT_232,Advanced Life Support,27,1334,706,628,0,Unpaid,False,True
+06/27/2024,PAT_233,Transport,19,688,447,241,392,Partial,True,True
+06/29/2024,PAT_234,Transport,31,830,457,373,715,Paid,True,True
+06/30/2024,PAT_235,Advanced Life Support,39,1460,741,719,1229,Paid,True,True
+07/01/2024,PAT_236,Advanced Life Support,35,1420,719,701,1288,Paid,True,True
+07/01/2024,PAT_237,Basic Life Support,20,900,519,381,813,Paid,False,True
+07/02/2024,PAT_238,Transport,12,604,307,297,541,Paid,True,True
+07/05/2024,PAT_239,Advanced Life Support,31,1380,708,672,0,Unpaid,True,True
+07/06/2024,PAT_240,Basic Life Support,16,852,439,413,295,Partial,False,True
+07/06/2024,PAT_241,Transport,15,640,340,300,275,Partial,True,True
+07/06/2024,PAT_242,Advanced Life Support,10,1130,597,533,0,Unpaid,False,True
+07/07/2024,PAT_243,Transport,17,664,336,328,613,Paid,True,True
+07/08/2024,PAT_244,Transport,8,556,361,195,539,Paid,True,True
+07/08/2024,PAT_245,Basic Life Support,17,864,562,302,0,Unpaid,True,True
+07/09/2024,PAT_246,Advanced Life Support,16,1202,612,590,1097,Paid,True,False
+07/09/2024,PAT_247,Advanced Life Support,21,1262,820,442,1207,Paid,True,True
+07/10/2024,PAT_248,Advanced Life Support,26,1322,859,463,553,Partial,True,True
+07/10/2024,PAT_249,Advanced Life Support,22,1274,828,446,1243,Paid,True,True
+07/17/2024,PAT_250,Advanced Life Support,8,1106,620,486,1027,Paid,True,True
+07/18/2024,PAT_251,Advanced Life Support,16,1202,705,497,1069,Paid,True,True
+07/18/2024,PAT_252,Advanced Life Support,39,1460,870,590,0,Unpaid,True,True
+07/19/2024,PAT_253,Basic Life Support,25,960,624,336,884,Paid,True,True
+07/20/2024,PAT_254,Basic Life Support,26,972,498,474,840,Paid,True,True
+07/20/2024,PAT_255,Advanced Life Support,23,1286,836,450,1228,Paid,True,True
+07/20/2024,PAT_256,Advanced Life Support,20,1250,812,438,1164,Paid,True,True
+07/22/2024,PAT_257,Basic Life Support,15,840,491,349,757,Paid,True,True
+07/22/2024,PAT_258,Transport,8,556,292,264,471,Paid,True,True
+07/23/2024,PAT_259,Advanced Life Support,10,1130,576,554,566,Partial,True,True
+07/23/2024,PAT_260,Transport,41,930,503,427,818,Paid,True,True
+07/24/2024,PAT_261,Basic Life Support,9,768,413,355,673,Paid,True,True
+07/24/2024,PAT_262,Advanced Life Support,31,1380,897,483,1313,Paid,True,True
+07/24/2024,PAT_263,Basic Life Support,20,900,453,447,329,Partial,True,True
+07/25/2024,PAT_264,Advanced Life Support,32,1390,774,616,1245,Paid,True,True
+07/25/2024,PAT_265,Basic Life Support,33,1050,628,422,997,Paid,True,True
+07/26/2024,PAT_266,Basic Life Support,16,852,428,424,756,Paid,True,True
+07/26/2024,PAT_267,Advanced Life Support,12,1154,750,404,1111,Paid,True,True
+07/27/2024,PAT_268,Transport,15,640,416,224,592,Paid,True,True
+07/29/2024,PAT_269,Advanced Life Support,31,1380,750,630,1304,Paid,False,True
+07/29/2024,PAT_270,Transport,27,784,418,366,673,Paid,True,True
+07/29/2024,PAT_271,Basic Life Support,25,960,520,440,858,Paid,True,True
+07/30/2024,PAT_272,Advanced Life Support,14,1178,694,484,0,Unpaid,True,True
+07/31/2024,PAT_273,Advanced Life Support,25,1310,753,557,1152,Paid,True,True
+07/31/2024,PAT_274,Advanced Life Support,15,1190,688,502,1045,Paid,True,True
+08/01/2024,PAT_275,Advanced Life Support,25,1310,704,606,1220,Paid,True,True
+08/02/2024,PAT_276,Advanced Life Support,9,1118,652,466,429,Partial,True,True
+08/02/2024,PAT_277,Advanced Life Support,19,1238,805,433,328,Partial,True,True
+08/05/2024,PAT_278,Advanced Life Support,16,1202,623,579,1027,Paid,False,True
+08/05/2024,PAT_279,Basic Life Support,13,816,441,375,754,Paid,True,True
+08/07/2024,PAT_280,Advanced Life Support,6,1082,575,507,1013,Paid,True,True
+08/07/2024,PAT_281,Basic Life Support,17,864,483,381,402,Partial,True,True
+08/07/2024,PAT_282,Advanced Life Support,17,1214,789,425,710,Partial,False,True
+08/13/2024,PAT_283,Basic Life Support,40,1120,579,541,1050,Paid,True,True
+08/14/2024,PAT_284,Advanced Life Support,36,1430,930,500,1305,Paid,True,True
+08/16/2024,PAT_285,Advanced Life Support,37,1440,837,603,1375,Paid,True,True
+08/17/2024,PAT_286,Advanced Life Support,14,1178,766,412,1116,Paid,True,True
+08/18/2024,PAT_287,Basic Life Support,36,1080,625,455,0,Unpaid,True,True
+08/19/2024,PAT_288,Basic Life Support,37,1090,653,437,977,Paid,True,True
+08/19/2024,PAT_289,Advanced Life Support,20,1250,742,508,1128,Paid,True,True
+08/20/2024,PAT_290,Transport,15,640,328,312,595,Paid,False,True
+08/20/2024,PAT_291,Advanced Life Support,11,1142,572,570,1056,Paid,True,True
+08/21/2024,PAT_292,Advanced Life Support,45,1520,822,698,1407,Paid,True,True
+08/21/2024,PAT_293,Advanced Life Support,10,1130,651,479,1034,Paid,True,True
+08/22/2024,PAT_294,Transport,10,580,330,250,540,Paid,True,True
+08/22/2024,PAT_295,Advanced Life Support,22,1274,763,511,1224,Paid,True,True
+08/23/2024,PAT_296,Basic Life Support,43,1150,687,463,1011,Paid,True,True
+08/23/2024,PAT_297,Advanced Life Support,22,1274,686,588,1138,Paid,False,True
+08/24/2024,PAT_298,Basic Life Support,31,1030,576,454,922,Paid,True,False
+08/25/2024,PAT_299,Transport,12,604,337,267,233,Partial,False,True
+08/25/2024,PAT_300,Basic Life Support,48,1200,780,420,1166,Paid,True,True
+08/28/2024,PAT_301,Advanced Life Support,23,1286,836,450,1206,Paid,True,True
+08/28/2024,PAT_302,Basic Life Support,18,876,503,373,768,Paid,True,True
+08/28/2024,PAT_303,Advanced Life Support,20,1250,683,567,1163,Paid,True,True
+08/29/2024,PAT_304,Basic Life Support,36,1080,624,456,308,Partial,True,True
+08/29/2024,PAT_305,Advanced Life Support,29,1358,883,475,1250,Paid,True,True
+08/29/2024,PAT_306,Advanced Life Support,25,1310,683,627,1178,Paid,True,True
+09/01/2024,PAT_307,Transport,11,592,301,291,0,Unpaid,True,True
+09/04/2024,PAT_308,Basic Life Support,20,900,585,315,844,Paid,True,True
+09/04/2024,PAT_309,Advanced Life Support,20,1250,812,438,1207,Paid,True,True
+09/04/2024,PAT_310,Transport,12,604,322,282,547,Paid,True,True
+09/05/2024,PAT_311,Transport,28,796,427,369,749,Paid,True,True
+09/05/2024,PAT_312,Basic Life Support,12,804,429,375,710,Paid,True,True
+09/06/2024,PAT_313,Advanced Life Support,19,1238,805,433,1163,Paid,True,True
+09/06/2024,PAT_314,Advanced Life Support,16,1202,701,501,1055,Paid,True,True
+09/06/2024,PAT_315,Advanced Life Support,41,1480,881,599,1304,Paid,False,True
+09/07/2024,PAT_316,Advanced Life Support,31,1380,897,483,1318,Paid,False,True
+09/07/2024,PAT_317,Advanced Life Support,30,1370,820,550,1248,Paid,False,True
+09/07/2024,PAT_318,Basic Life Support,18,876,490,386,758,Paid,True,True
+09/08/2024,PAT_319,Transport,17,664,369,295,610,Paid,False,True
+09/08/2024,PAT_320,Transport,38,900,524,376,319,Partial,True,True
+09/08/2024,PAT_321,Basic Life Support,21,912,593,319,879,Paid,True,True
+09/09/2024,PAT_322,Advanced Life Support,13,1166,659,507,1045,Paid,True,True
+09/12/2024,PAT_323,Advanced Life Support,36,1430,930,500,1370,Paid,True,True
+09/14/2024,PAT_324,Advanced Life Support,13,1166,583,583,1077,Paid,True,True
+09/16/2024,PAT_325,Transport,14,628,326,302,541,Paid,True,True
+09/16/2024,PAT_326,Transport,37,890,524,366,836,Paid,True,True
+09/16/2024,PAT_327,Advanced Life Support,11,1142,631,511,1003,Paid,True,True
+09/17/2024,PAT_328,Advanced Life Support,18,1226,675,551,1090,Paid,True,True
+09/17/2024,PAT_329,Basic Life Support,14,828,463,365,745,Paid,True,True
+09/19/2024,PAT_330,Advanced Life Support,13,1166,658,508,0,Unpaid,True,True
+09/19/2024,PAT_331,Basic Life Support,22,924,502,422,411,Partial,True,True
+09/20/2024,PAT_332,Advanced Life Support,9,1118,654,464,0,Unpaid,True,True
+09/20/2024,PAT_333,Basic Life Support,15,840,437,403,765,Paid,True,True
+09/22/2024,PAT_334,Transport,24,748,414,334,0,Unpaid,True,True
+09/22/2024,PAT_335,Transport,22,724,420,304,645,Paid,True,True
+09/23/2024,PAT_336,Basic Life Support,15,840,546,294,769,Paid,True,True
+09/23/2024,PAT_337,Advanced Life Support,19,1238,805,433,1132,Paid,True,True
+09/24/2024,PAT_338,Basic Life Support,16,852,511,341,807,Paid,True,True
+09/24/2024,PAT_339,Advanced Life Support,16,1202,671,531,619,Partial,True,True
+09/25/2024,PAT_340,Basic Life Support,19,888,507,381,795,Paid,True,True
+09/27/2024,PAT_341,Advanced Life Support,19,1238,659,579,1050,Paid,True,True
+09/27/2024,PAT_342,Basic Life Support,39,1110,579,531,395,Partial,True,True
+09/28/2024,PAT_343,Transport,11,592,343,249,553,Paid,True,True
+09/30/2024,PAT_344,Advanced Life Support,46,1530,994,536,1476,Paid,True,False
+10/02/2024,PAT_345,Advanced Life Support,22,1274,738,536,1162,Paid,True,False
+10/03/2024,PAT_346,Basic Life Support,35,1070,622,448,1002,Paid,True,True
+10/03/2024,PAT_347,Advanced Life Support,42,1490,878,612,1396,Paid,True,True
+10/05/2024,PAT_348,Advanced Life Support,33,1400,752,648,1254,Paid,True,False
+10/07/2024,PAT_349,Basic Life Support,18,876,509,367,782,Paid,True,True
+10/08/2024,PAT_350,Transport,7,544,305,239,471,Paid,True,True
+10/08/2024,PAT_351,Advanced Life Support,45,1520,988,532,508,Partial,True,True
+10/09/2024,PAT_352,Advanced Life Support,33,1400,811,589,1341,Paid,True,True
+10/09/2024,PAT_353,Advanced Life Support,32,1390,761,629,1284,Paid,True,True
+10/09/2024,PAT_354,Advanced Life Support,38,1450,842,608,1355,Paid,True,True
+10/10/2024,PAT_355,Advanced Life Support,24,1298,713,585,1124,Paid,False,True
+10/11/2024,PAT_356,Transport,25,760,431,329,664,Paid,True,True
+10/11/2024,PAT_357,Basic Life Support,23,936,509,427,833,Paid,True,True
+10/14/2024,PAT_358,Advanced Life Support,21,1262,727,535,1122,Paid,True,True
+10/17/2024,PAT_359,Advanced Life Support,15,1190,774,416,1140,Paid,True,False
+10/17/2024,PAT_360,Advanced Life Support,33,1400,755,645,1229,Paid,True,True
+10/18/2024,PAT_361,Transport,14,628,347,281,560,Paid,True,True
+10/19/2024,PAT_362,Advanced Life Support,13,1166,684,482,310,Partial,True,True
+10/22/2024,PAT_363,Advanced Life Support,16,1202,709,493,654,Partial,True,True
+10/24/2024,PAT_364,Advanced Life Support,22,1274,828,446,592,Partial,True,True
+10/24/2024,PAT_365,Advanced Life Support,38,1450,942,508,0,Unpaid,True,False
+10/25/2024,PAT_366,Basic Life Support,15,840,546,294,268,Partial,True,True
+10/25/2024,PAT_367,Basic Life Support,37,1090,610,480,981,Paid,True,True
+10/25/2024,PAT_368,Advanced Life Support,19,1238,684,554,1077,Paid,True,True
+10/26/2024,PAT_369,Basic Life Support,12,804,415,389,749,Paid,True,True
+10/28/2024,PAT_370,Advanced Life Support,35,1420,923,497,549,Partial,True,True
+10/28/2024,PAT_371,Basic Life Support,19,888,577,311,814,Paid,True,False
+10/29/2024,PAT_372,Basic Life Support,14,828,476,352,766,Paid,True,True
+10/29/2024,PAT_373,Basic Life Support,19,888,455,433,0,Unpaid,True,True
+10/30/2024,PAT_374,Advanced Life Support,21,1262,667,595,1111,Paid,True,True
+10/30/2024,PAT_375,Basic Life Support,28,996,503,493,933,Paid,True,True
+10/31/2024,PAT_376,Basic Life Support,39,1110,591,519,320,Partial,True,True
+11/01/2024,PAT_377,Advanced Life Support,25,1310,762,548,731,Partial,True,True
+11/01/2024,PAT_378,Basic Life Support,25,960,492,468,859,Paid,False,True
+11/01/2024,PAT_379,Basic Life Support,46,1180,687,493,1097,Paid,True,True
+11/03/2024,PAT_380,Basic Life Support,18,876,477,399,0,Unpaid,True,True
+11/03/2024,PAT_381,Advanced Life Support,22,1274,828,446,0,Unpaid,False,True
+11/03/2024,PAT_382,Basic Life Support,26,972,501,471,866,Paid,False,True
+11/04/2024,PAT_383,Advanced Life Support,36,1430,930,500,1355,Paid,True,True
+11/04/2024,PAT_384,Basic Life Support,17,864,489,375,779,Paid,True,True
+11/05/2024,PAT_385,Basic Life Support,33,1050,564,486,958,Paid,True,True
+11/05/2024,PAT_386,Advanced Life Support,19,1238,660,578,314,Partial,True,True
+11/07/2024,PAT_387,Advanced Life Support,34,1410,916,494,1335,Paid,True,True
+11/08/2024,PAT_388,Transport,12,604,336,268,530,Paid,True,True
+11/10/2024,PAT_389,Advanced Life Support,9,1118,575,543,954,Paid,True,True
+11/10/2024,PAT_390,Advanced Life Support,43,1500,885,615,490,Partial,True,True
+11/10/2024,PAT_391,Basic Life Support,17,864,437,427,724,Paid,True,True
+11/11/2024,PAT_392,Basic Life Support,18,876,499,377,802,Paid,True,True
+11/11/2024,PAT_393,Advanced Life Support,20,1250,812,438,0,Unpaid,True,True
+11/11/2024,PAT_394,Basic Life Support,18,876,439,437,284,Partial,True,False
+11/12/2024,PAT_395,Advanced Life Support,11,1142,742,400,1076,Paid,True,True
+11/13/2024,PAT_396,Transport,14,628,318,310,553,Paid,True,True
+11/13/2024,PAT_397,Transport,24,748,432,316,652,Paid,True,True
+11/14/2024,PAT_398,Advanced Life Support,17,1214,613,601,1078,Paid,True,True
+11/14/2024,PAT_399,Advanced Life Support,33,1400,729,671,1179,Paid,True,True
+11/14/2024,PAT_400,Basic Life Support,17,864,488,376,768,Paid,True,True
+11/15/2024,PAT_401,Basic Life Support,40,1120,728,392,0,Unpaid,True,True
+11/15/2024,PAT_402,Transport,15,640,366,274,561,Paid,False,True
+11/15/2024,PAT_403,Transport,23,736,478,258,379,Partial,True,True
+11/17/2024,PAT_404,Transport,27,784,424,360,696,Paid,False,True
+11/17/2024,PAT_405,Basic Life Support,23,936,608,328,396,Partial,True,True
+11/20/2024,PAT_406,Advanced Life Support,16,1202,627,575,1037,Paid,True,True
+11/21/2024,PAT_407,Transport,23,736,410,326,653,Paid,True,True
+11/22/2024,PAT_408,Advanced Life Support,10,1130,734,396,1059,Paid,True,True
+11/22/2024,PAT_409,Basic Life Support,23,936,558,378,886,Paid,True,True
+11/23/2024,PAT_410,Advanced Life Support,19,1238,668,570,1054,Paid,True,True
+11/23/2024,PAT_411,Advanced Life Support,31,1380,717,663,1218,Paid,True,True
+11/25/2024,PAT_412,Transport,28,796,419,377,702,Paid,True,True
+11/25/2024,PAT_413,Basic Life Support,29,1008,655,353,926,Paid,True,True
+11/25/2024,PAT_414,Advanced Life Support,15,1190,668,522,1099,Paid,True,True
+11/26/2024,PAT_415,Basic Life Support,31,1030,670,360,969,Paid,True,True
+11/26/2024,PAT_416,Advanced Life Support,19,1238,805,433,1217,Paid,True,True
+11/26/2024,PAT_417,Advanced Life Support,14,1178,678,500,1120,Paid,True,True
+11/27/2024,PAT_418,Basic Life Support,41,1130,609,521,985,Paid,True,True
+11/27/2024,PAT_419,Basic Life Support,25,960,512,448,844,Paid,True,True
+11/28/2024,PAT_420,Advanced Life Support,20,1250,629,621,711,Partial,True,True
+11/29/2024,PAT_421,Transport,32,840,501,339,470,Partial,False,True
+11/30/2024,PAT_422,Basic Life Support,21,912,460,452,809,Paid,True,True
+12/04/2024,PAT_423,Transport,22,724,383,341,356,Partial,True,True
+12/04/2024,PAT_424,Basic Life Support,34,1060,598,462,968,Paid,True,True
+12/05/2024,PAT_425,Advanced Life Support,26,1322,716,606,1246,Paid,True,True
+12/05/2024,PAT_426,Advanced Life Support,39,1460,770,690,1334,Paid,True,True
+12/06/2024,PAT_427,Basic Life Support,21,912,546,366,829,Paid,False,True
+12/06/2024,PAT_428,Transport,44,960,573,387,465,Partial,True,True
+12/06/2024,PAT_429,Advanced Life Support,21,1262,695,567,1121,Paid,True,True
+12/08/2024,PAT_430,Basic Life Support,20,900,453,447,796,Paid,True,True
+12/08/2024,PAT_431,Basic Life Support,46,1180,620,560,0,Unpaid,True,True
+12/09/2024,PAT_432,Basic Life Support,39,1110,603,507,1035,Paid,True,True
+12/09/2024,PAT_433,Basic Life Support,12,804,523,281,756,Paid,True,True
+12/09/2024,PAT_434,Advanced Life Support,40,1470,828,642,1341,Paid,True,False
+12/10/2024,PAT_435,Basic Life Support,25,960,519,441,416,Partial,True,True
+12/12/2024,PAT_436,Basic Life Support,26,972,632,340,888,Paid,True,True
+12/14/2024,PAT_437,Transport,20,700,455,245,0,Unpaid,True,True
+12/17/2024,PAT_438,Transport,25,760,494,266,0,Unpaid,True,True
+12/19/2024,PAT_439,Advanced Life Support,15,1190,688,502,1063,Paid,True,True
+12/27/2024,PAT_440,Advanced Life Support,44,1510,842,668,391,Partial,True,True
+12/27/2024,PAT_441,Transport,30,820,467,353,733,Paid,False,False
+12/28/2024,PAT_442,Basic Life Support,18,876,569,307,813,Paid,True,True
+12/29/2024,PAT_443,Transport,22,724,398,326,632,Paid,False,True
+12/29/2024,PAT_444,Advanced Life Support,17,1214,789,425,1129,Paid,True,True
+12/31/2024,PAT_445,Basic Life Support,21,912,508,404,809,Paid,True,True
+12/31/2024,PAT_446,Transport,41,930,510,420,804,Paid,True,True
+01/01/2025,PAT_447,Advanced Life Support,41,1480,808,672,1296,Paid,True,True
+01/01/2025,PAT_448,Transport,25,760,424,336,680,Paid,True,True
+01/01/2025,PAT_449,Advanced Life Support,18,1226,677,549,1134,Paid,True,True
+01/02/2025,PAT_450,Advanced Life Support,18,1226,631,595,1034,Paid,True,True
+01/02/2025,PAT_451,Basic Life Support,36,1080,609,471,975,Paid,True,True
+01/02/2025,PAT_452,Basic Life Support,30,1020,541,479,844,Paid,True,True
+01/04/2025,PAT_453,Transport,13,616,308,308,515,Paid,True,True
+01/05/2025,PAT_454,Advanced Life Support,25,1310,655,655,1160,Paid,True,True
+01/05/2025,PAT_455,Advanced Life Support,23,1286,721,565,1164,Paid,True,True
+01/05/2025,PAT_456,Advanced Life Support,39,1460,902,558,0,Unpaid,True,True
+01/07/2025,PAT_457,Transport,17,664,342,322,203,Partial,True,True
+01/07/2025,PAT_458,Advanced Life Support,21,1262,646,616,1082,Paid,True,True
+01/08/2025,PAT_459,Basic Life Support,26,972,512,460,817,Paid,True,True
+01/10/2025,PAT_460,Transport,16,652,362,290,610,Paid,True,True
+01/11/2025,PAT_461,Basic Life Support,17,864,534,330,822,Paid,False,True
+01/11/2025,PAT_462,Basic Life Support,35,1070,606,464,920,Paid,True,False
+01/11/2025,PAT_463,Transport,16,652,326,326,0,Unpaid,True,True
+01/12/2025,PAT_464,Basic Life Support,23,936,578,358,886,Paid,True,True
+01/12/2025,PAT_465,Advanced Life Support,33,1400,700,700,1256,Paid,False,True
+01/13/2025,PAT_466,Advanced Life Support,30,1370,846,524,1312,Paid,True,True
+01/13/2025,PAT_467,Advanced Life Support,22,1274,690,584,1176,Paid,True,True
+01/14/2025,PAT_468,Basic Life Support,50,1220,610,610,1002,Paid,False,True
+01/15/2025,PAT_469,Advanced Life Support,18,1226,613,613,1002,Paid,True,True
+01/15/2025,PAT_470,Advanced Life Support,37,1440,889,551,1282,Paid,True,True
+01/16/2025,PAT_471,Advanced Life Support,21,1262,779,483,1111,Paid,True,True
+01/16/2025,PAT_472,Basic Life Support,33,1050,534,516,0,Unpaid,True,True
+01/16/2025,PAT_473,Basic Life Support,11,792,408,384,437,Partial,True,True
+01/22/2025,PAT_474,Basic Life Support,22,924,503,421,0,Unpaid,True,True
+01/24/2025,PAT_475,Advanced Life Support,24,1298,714,584,1121,Paid,True,True
+01/25/2025,PAT_476,Advanced Life Support,8,1106,632,474,522,Partial,True,False
+01/25/2025,PAT_477,Basic Life Support,20,900,556,344,828,Paid,True,True
+01/26/2025,PAT_478,Transport,24,748,398,350,629,Paid,True,True
+01/27/2025,PAT_479,Basic Life Support,29,1008,510,498,858,Paid,True,True
+01/27/2025,PAT_480,Advanced Life Support,22,1274,637,637,1054,Paid,True,True
+01/27/2025,PAT_481,Basic Life Support,20,900,512,388,302,Partial,True,True
+01/29/2025,PAT_482,Advanced Life Support,46,1530,765,765,1383,Paid,False,True
+01/29/2025,PAT_483,Advanced Life Support,12,1154,577,577,963,Paid,True,True
+01/29/2025,PAT_484,Advanced Life Support,8,1106,683,423,1032,Paid,True,True
+01/31/2025,PAT_485,Advanced Life Support,16,1202,742,460,1077,Paid,True,True
+02/01/2025,PAT_486,Advanced Life Support,34,1410,705,705,1268,Paid,True,True
+02/01/2025,PAT_487,Transport,16,652,403,249,0,Unpaid,True,True
+02/03/2025,PAT_488,Advanced Life Support,25,1310,809,501,1184,Paid,True,True
+02/04/2025,PAT_489,Advanced Life Support,28,1346,738,608,1151,Paid,True,True
+02/04/2025,PAT_490,Advanced Life Support,23,1286,684,602,1137,Paid,True,True
+02/06/2025,PAT_491,Advanced Life Support,22,1274,668,606,1175,Paid,True,True
+02/07/2025,PAT_492,Advanced Life Support,25,1310,809,501,1185,Paid,True,True
+02/08/2025,PAT_493,Basic Life Support,31,1030,532,498,914,Paid,False,True
+02/08/2025,PAT_494,Advanced Life Support,42,1490,853,637,1342,Paid,True,True
+02/09/2025,PAT_495,Basic Life Support,36,1080,540,540,991,Paid,True,True
+02/09/2025,PAT_496,Advanced Life Support,16,1202,601,601,568,Partial,True,True
+02/10/2025,PAT_497,Advanced Life Support,27,1334,824,510,672,Partial,True,False
+02/10/2025,PAT_498,Advanced Life Support,11,1142,571,571,547,Partial,True,True
+02/11/2025,PAT_499,Basic Life Support,19,888,469,419,768,Paid,True,True
+02/11/2025,PAT_500,Transport,30,820,446,374,0,Unpaid,True,True
+02/11/2025,PAT_501,Advanced Life Support,19,1238,648,590,642,Partial,True,True
+02/13/2025,PAT_502,Advanced Life Support,26,1322,685,637,1192,Paid,True,True
+02/13/2025,PAT_503,Advanced Life Support,34,1410,871,539,1316,Paid,True,True
+02/13/2025,PAT_504,Basic Life Support,45,1170,653,517,1020,Paid,True,True
+02/15/2025,PAT_505,Basic Life Support,21,912,509,403,818,Paid,True,True
+02/16/2025,PAT_506,Advanced Life Support,41,1480,788,692,1270,Paid,True,True
+02/17/2025,PAT_507,Advanced Life Support,16,1202,601,601,1079,Paid,True,True
+02/17/2025,PAT_508,Basic Life Support,36,1080,588,492,998,Paid,True,True
+02/17/2025,PAT_509,Advanced Life Support,43,1500,782,718,1250,Paid,True,True
+02/18/2025,PAT_510,Transport,23,736,373,363,609,Paid,True,True
+02/19/2025,PAT_511,Basic Life Support,45,1170,609,561,999,Paid,False,True
+02/20/2025,PAT_512,Basic Life Support,20,900,498,402,0,Unpaid,True,True
+02/20/2025,PAT_513,Basic Life Support,11,792,407,385,658,Paid,True,False
+02/20/2025,PAT_514,Basic Life Support,17,864,534,330,822,Paid,True,True
+02/24/2025,PAT_515,Advanced Life Support,31,1380,775,605,1191,Paid,True,True
+02/24/2025,PAT_516,Basic Life Support,23,936,496,440,339,Partial,True,True
+02/27/2025,PAT_517,Transport,39,910,562,348,818,Paid,True,True
+02/27/2025,PAT_518,Advanced Life Support,14,1178,641,537,992,Paid,True,True
+02/28/2025,PAT_519,Transport,42,940,470,470,0,Unpaid,False,True
+03/01/2025,PAT_520,Advanced Life Support,31,1380,807,573,1287,Paid,True,True
+03/01/2025,PAT_521,Advanced Life Support,26,1322,902,420,0,Unpaid,True,True
+03/02/2025,PAT_522,Transport,11,592,312,280,183,Partial,True,True
+03/02/2025,PAT_523,Basic Life Support,15,840,485,355,773,Paid,True,True
+03/03/2025,PAT_524,Advanced Life Support,20,1250,762,488,1186,Paid,True,True
+03/04/2025,PAT_525,Basic Life Support,15,840,502,338,816,Paid,True,True
+03/04/2025,PAT_526,Basic Life Support,22,924,569,355,883,Paid,True,True
+03/06/2025,PAT_527,Basic Life Support,21,912,622,290,860,Paid,False,True
+03/06/2025,PAT_528,Transport,13,616,420,196,350,Partial,True,True
+03/08/2025,PAT_529,Basic Life Support,36,1080,653,427,1026,Paid,True,True
+03/08/2025,PAT_530,Transport,34,860,467,393,0,Unpaid,True,False
+03/09/2025,PAT_531,Advanced Life Support,29,1358,813,545,1277,Paid,True,True
+03/10/2025,PAT_532,Basic Life Support,19,888,499,389,782,Paid,True,True
+03/10/2025,PAT_533,Basic Life Support,15,840,516,324,817,Paid,True,True
+03/10/2025,PAT_534,Advanced Life Support,44,1510,925,585,1432,Paid,True,True
+03/11/2025,PAT_535,Basic Life Support,25,960,572,388,877,Paid,True,True
+03/11/2025,PAT_536,Basic Life Support,15,840,474,366,771,Paid,True,False
+03/12/2025,PAT_537,Transport,17,664,373,291,581,Paid,True,True
+03/12/2025,PAT_538,Basic Life Support,41,1130,674,456,1048,Paid,True,True
+03/13/2025,PAT_539,Transport,9,568,331,237,522,Paid,True,True
+03/13/2025,PAT_540,Basic Life Support,43,1150,672,478,0,Unpaid,True,True
+03/14/2025,PAT_541,Advanced Life Support,26,1322,810,512,1265,Paid,True,True
+03/16/2025,PAT_542,Advanced Life Support,12,1154,712,442,0,Unpaid,True,True
+03/17/2025,PAT_543,Advanced Life Support,13,1166,703,463,0,Unpaid,True,True
+03/17/2025,PAT_544,Basic Life Support,15,840,452,388,389,Partial,True,True
+03/18/2025,PAT_545,Basic Life Support,14,828,448,380,0,Unpaid,True,True
+03/18/2025,PAT_546,Basic Life Support,15,840,573,267,803,Paid,True,True
+03/18/2025,PAT_547,Advanced Life Support,40,1470,900,570,0,Unpaid,True,True
+03/19/2025,PAT_548,Basic Life Support,18,876,490,386,780,Paid,True,True
+03/19/2025,PAT_549,Advanced Life Support,42,1490,821,669,1379,Paid,True,True
+03/20/2025,PAT_550,Transport,14,628,370,258,571,Paid,True,True
+03/20/2025,PAT_551,Advanced Life Support,13,1166,721,445,1056,Paid,True,True
+03/22/2025,PAT_552,Transport,27,784,535,249,737,Paid,True,True
+03/27/2025,PAT_553,Transport,12,604,319,285,544,Paid,True,True
+03/27/2025,PAT_554,Basic Life Support,33,1050,609,441,976,Paid,True,True
+03/28/2025,PAT_555,Advanced Life Support,8,1106,624,482,978,Paid,True,True
+03/29/2025,PAT_556,Advanced Life Support,23,1286,695,591,1190,Paid,True,True
+03/29/2025,PAT_557,Advanced Life Support,8,1106,632,474,983,Paid,False,True
+03/30/2025,PAT_558,Transport,37,890,514,376,866,Paid,True,True
+03/30/2025,PAT_559,Transport,20,700,429,271,176,Partial,True,True
+03/31/2025,PAT_560,Transport,21,712,432,280,335,Partial,True,True
+04/02/2025,PAT_561,Transport,26,772,413,359,719,Paid,True,True
+04/02/2025,PAT_562,Basic Life Support,25,960,515,445,867,Paid,True,True
+04/03/2025,PAT_563,Advanced Life Support,21,1262,719,543,1219,Paid,True,True
+04/03/2025,PAT_564,Advanced Life Support,13,1166,619,547,1042,Paid,True,True
+04/04/2025,PAT_565,Transport,28,796,543,253,773,Paid,True,True
+04/04/2025,PAT_566,Advanced Life Support,26,1322,756,566,1188,Paid,True,True
+04/05/2025,PAT_567,Basic Life Support,18,876,490,386,0,Unpaid,True,True
+04/07/2025,PAT_568,Basic Life Support,34,1060,563,497,939,Paid,True,True
+04/09/2025,PAT_569,Basic Life Support,32,1040,549,491,980,Paid,True,True
+04/11/2025,PAT_570,Advanced Life Support,11,1142,636,506,1071,Paid,True,True
+04/12/2025,PAT_571,Transport,18,676,403,273,281,Partial,False,True
+04/12/2025,PAT_572,Basic Life Support,17,864,528,336,807,Paid,True,True
+04/13/2025,PAT_573,Transport,35,870,488,382,310,Partial,True,True
+04/14/2025,PAT_574,Advanced Life Support,15,1190,669,521,1040,Paid,True,True
+04/14/2025,PAT_575,Advanced Life Support,19,1238,738,500,1164,Paid,False,True
+04/17/2025,PAT_576,Basic Life Support,33,1050,601,449,372,Partial,True,True
+04/17/2025,PAT_577,Advanced Life Support,10,1130,637,493,492,Partial,True,True
+04/19/2025,PAT_578,Advanced Life Support,9,1118,602,516,1037,Paid,True,True
+04/20/2025,PAT_579,Basic Life Support,6,732,430,302,688,Paid,True,True
+04/22/2025,PAT_580,Basic Life Support,23,936,639,297,924,Paid,True,True
+04/22/2025,PAT_581,Transport,18,676,383,293,596,Paid,True,True
+04/22/2025,PAT_582,Basic Life Support,39,1110,652,458,1052,Paid,True,True
+04/23/2025,PAT_583,Advanced Life Support,35,1420,889,531,1399,Paid,True,True
+04/23/2025,PAT_584,Advanced Life Support,45,1520,858,662,1472,Paid,True,True
+04/24/2025,PAT_585,Transport,33,850,490,360,751,Paid,False,True
+04/27/2025,PAT_586,Basic Life Support,16,852,581,271,836,Paid,True,True
+04/27/2025,PAT_587,Basic Life Support,7,744,399,345,715,Paid,True,True
+04/28/2025,PAT_588,Basic Life Support,16,852,514,338,0,Unpaid,True,True
+05/03/2025,PAT_589,Advanced Life Support,28,1346,693,653,1173,Paid,True,True
+05/04/2025,PAT_590,Basic Life Support,49,1210,647,563,1050,Paid,True,True
+05/04/2025,PAT_591,Transport,18,676,346,330,0,Unpaid,True,True
+05/05/2025,PAT_592,Advanced Life Support,36,1430,810,620,1345,Paid,True,True
+05/06/2025,PAT_593,Advanced Life Support,33,1400,910,490,1304,Paid,True,True
+05/06/2025,PAT_594,Transport,43,950,562,388,904,Paid,True,True
+05/07/2025,PAT_595,Advanced Life Support,23,1286,662,624,0,Unpaid,True,True
+05/07/2025,PAT_596,Advanced Life Support,8,1106,560,546,1000,Paid,True,True
+05/08/2025,PAT_597,Advanced Life Support,20,1250,812,438,1142,Paid,True,True
+05/09/2025,PAT_598,Transport,40,920,514,406,311,Partial,True,True
+05/09/2025,PAT_599,Advanced Life Support,36,1430,930,500,1336,Paid,False,True
+05/11/2025,PAT_600,Transport,17,664,385,279,596,Paid,True,True
+05/11/2025,PAT_601,Advanced Life Support,19,1238,805,433,1198,Paid,True,True
+05/11/2025,PAT_602,Advanced Life Support,29,1358,769,589,1206,Paid,True,True
+05/13/2025,PAT_603,Basic Life Support,20,900,463,437,782,Paid,True,False
+05/13/2025,PAT_604,Advanced Life Support,26,1322,859,463,1287,Paid,True,True
+05/14/2025,PAT_605,Advanced Life Support,22,1274,760,514,1188,Paid,True,True
+05/14/2025,PAT_606,Transport,37,890,464,426,805,Paid,True,True
+05/16/2025,PAT_607,Advanced Life Support,26,1322,785,537,1181,Paid,True,False
+05/16/2025,PAT_608,Transport,47,990,574,416,247,Partial,True,True
+05/16/2025,PAT_609,Advanced Life Support,25,1310,695,615,1176,Paid,True,True
+05/17/2025,PAT_610,Basic Life Support,19,888,527,361,809,Paid,True,True
+05/17/2025,PAT_611,Advanced Life Support,14,1178,652,526,1112,Paid,True,True
+05/17/2025,PAT_612,Transport,19,688,349,339,571,Paid,True,False
+05/20/2025,PAT_613,Basic Life Support,24,948,550,398,275,Partial,True,True
+05/20/2025,PAT_614,Transport,39,910,533,377,850,Paid,True,True
+05/21/2025,PAT_615,Advanced Life Support,33,1400,701,699,1174,Paid,True,True
+05/21/2025,PAT_616,Transport,45,970,552,418,877,Paid,True,False
+05/22/2025,PAT_617,Advanced Life Support,37,1440,731,709,717,Partial,True,True
+05/23/2025,PAT_618,Transport,35,870,466,404,757,Paid,True,True
+05/24/2025,PAT_619,Transport,15,640,371,269,348,Partial,False,True
+05/24/2025,PAT_620,Basic Life Support,44,1160,695,465,1087,Paid,True,True
+05/25/2025,PAT_621,Advanced Life Support,15,1190,611,579,1078,Paid,True,True
+05/26/2025,PAT_622,Basic Life Support,36,1080,557,523,903,Paid,True,True
+05/26/2025,PAT_623,Advanced Life Support,23,1286,761,525,0,Unpaid,True,True
+05/26/2025,PAT_624,Basic Life Support,18,876,491,385,802,Paid,True,True
+05/27/2025,PAT_625,Basic Life Support,26,972,501,471,901,Paid,True,True
+05/29/2025,PAT_626,Advanced Life Support,8,1106,719,387,1077,Paid,True,True
+05/30/2025,PAT_627,Basic Life Support,23,936,608,328,889,Paid,True,True
+06/01/2025,PAT_628,Advanced Life Support,17,1214,618,596,557,Partial,True,True
+06/01/2025,PAT_629,Transport,6,532,304,228,501,Paid,True,True
+06/01/2025,PAT_630,Advanced Life Support,26,1322,859,463,1226,Paid,True,True
+06/02/2025,PAT_631,Basic Life Support,35,1070,540,530,262,Partial,True,True
+06/02/2025,PAT_632,Basic Life Support,15,840,423,417,721,Paid,True,True
+06/02/2025,PAT_633,Advanced Life Support,25,1310,693,617,1182,Paid,True,True
+06/03/2025,PAT_634,Basic Life Support,15,840,546,294,803,Paid,True,False
+06/03/2025,PAT_635,Basic Life Support,15,840,439,401,734,Paid,True,False
+06/06/2025,PAT_636,Advanced Life Support,20,1250,715,535,1191,Paid,False,True
+06/06/2025,PAT_637,Advanced Life Support,29,1358,883,475,0,Unpaid,True,True
+06/06/2025,PAT_638,Advanced Life Support,26,1322,725,597,595,Partial,True,True
+06/07/2025,PAT_639,Advanced Life Support,22,1274,828,446,1172,Paid,True,True
+06/08/2025,PAT_640,Transport,13,616,339,277,581,Paid,True,True
+06/08/2025,PAT_641,Basic Life Support,39,1110,614,496,1025,Paid,True,False
+06/09/2025,PAT_642,Advanced Life Support,18,1226,638,588,1047,Paid,True,True
+06/09/2025,PAT_643,Transport,33,850,446,404,749,Paid,False,False
+06/10/2025,PAT_644,Advanced Life Support,14,1178,631,547,1091,Paid,True,True
+06/10/2025,PAT_645,Basic Life Support,14,828,496,332,733,Paid,True,True
+06/10/2025,PAT_646,Advanced Life Support,27,1334,867,467,0,Unpaid,True,True
+06/12/2025,PAT_647,Basic Life Support,21,912,479,433,796,Paid,True,True
+06/14/2025,PAT_648,Basic Life Support,20,900,498,402,832,Paid,True,True
+06/16/2025,PAT_649,Advanced Life Support,11,1142,645,497,1070,Paid,True,True
+06/21/2025,PAT_650,Basic Life Support,10,780,418,362,697,Paid,True,True
+06/22/2025,PAT_651,Basic Life Support,21,912,544,368,857,Paid,True,True
+06/22/2025,PAT_652,Basic Life Support,29,1008,532,476,921,Paid,True,True
+06/22/2025,PAT_653,Basic Life Support,15,840,546,294,0,Unpaid,True,True
+06/23/2025,PAT_654,Advanced Life Support,13,1166,650,516,1112,Paid,True,True
+06/23/2025,PAT_655,Basic Life Support,9,768,445,323,737,Paid,True,True
+06/23/2025,PAT_656,Transport,48,1000,582,418,886,Paid,True,False
+06/24/2025,PAT_657,Advanced Life Support,38,1450,942,508,1395,Paid,True,True
+06/24/2025,PAT_658,Basic Life Support,26,972,517,455,840,Paid,True,True
+06/26/2025,PAT_659,Advanced Life Support,13,1166,645,521,997,Paid,True,True
+06/26/2025,PAT_660,Transport,22,724,387,337,681,Paid,True,True
+06/27/2025,PAT_661,Basic Life Support,19,888,471,417,757,Paid,False,True
+06/27/2025,PAT_662,Basic Life Support,10,780,407,373,708,Paid,False,True
+06/28/2025,PAT_663,Basic Life Support,18,876,524,352,433,Partial,True,True
+06/28/2025,PAT_664,Advanced Life Support,11,1142,636,506,998,Paid,True,True
+06/30/2025,PAT_665,Advanced Life Support,33,1400,813,587,392,Partial,True,True
+07/01/2025,PAT_666,Transport,21,712,463,249,421,Partial,True,True
+07/01/2025,PAT_667,Advanced Life Support,41,1480,820,660,1366,Paid,True,True
+07/02/2025,PAT_668,Advanced Life Support,17,1214,649,565,346,Partial,False,True
+07/02/2025,PAT_669,Basic Life Support,25,960,485,475,0,Unpaid,True,True
+07/02/2025,PAT_670,Advanced Life Support,47,1540,812,728,403,Partial,True,True
+07/03/2025,PAT_671,Advanced Life Support,21,1262,687,575,1191,Paid,True,True
+07/03/2025,PAT_672,Advanced Life Support,14,1178,589,589,976,Paid,True,True
+07/04/2025,PAT_673,Basic Life Support,14,828,538,290,782,Paid,True,True
+07/04/2025,PAT_674,Advanced Life Support,17,1214,651,563,1142,Paid,True,True
+07/04/2025,PAT_675,Transport,43,950,505,445,875,Paid,True,True
+07/06/2025,PAT_676,Advanced Life Support,43,1500,777,723,756,Partial,True,True
+07/07/2025,PAT_677,Basic Life Support,14,828,487,341,750,Paid,True,True
+07/07/2025,PAT_678,Basic Life Support,15,840,452,388,0,Unpaid,True,True
+07/08/2025,PAT_679,Transport,30,820,457,363,767,Paid,True,True
+07/08/2025,PAT_680,Advanced Life Support,12,1154,600,554,1082,Paid,True,True
+07/09/2025,PAT_681,Transport,48,1000,650,350,936,Paid,True,True
+07/09/2025,PAT_682,Advanced Life Support,17,1214,789,425,1178,Paid,True,True
+07/10/2025,PAT_683,Transport,10,580,298,282,526,Paid,True,True
+07/10/2025,PAT_684,Basic Life Support,31,1030,670,360,959,Paid,True,True
+07/11/2025,PAT_685,Basic Life Support,14,828,417,411,718,Paid,True,True
+07/12/2025,PAT_686,Advanced Life Support,38,1450,802,648,1258,Paid,True,True
+07/13/2025,PAT_687,Advanced Life Support,40,1470,867,603,1412,Paid,True,True
+07/13/2025,PAT_688,Advanced Life Support,16,1202,628,574,0,Unpaid,True,True
+07/13/2025,PAT_689,Basic Life Support,14,828,426,402,778,Paid,True,False
+07/14/2025,PAT_690,Advanced Life Support,25,1310,694,616,1112,Paid,True,True
+07/15/2025,PAT_691,Transport,28,796,443,353,748,Paid,True,True
+07/15/2025,PAT_692,Basic Life Support,13,816,444,372,700,Paid,False,True
+07/15/2025,PAT_693,Basic Life Support,12,804,443,361,733,Paid,True,True
+07/16/2025,PAT_694,Basic Life Support,23,936,484,452,809,Paid,True,True
+07/17/2025,PAT_695,Transport,17,664,345,319,614,Paid,True,True
+07/19/2025,PAT_696,Transport,17,664,333,331,582,Paid,True,True
+07/19/2025,PAT_697,Advanced Life Support,12,1154,651,503,1099,Paid,True,True
+07/19/2025,PAT_698,Basic Life Support,42,1140,574,566,945,Paid,True,False
+07/20/2025,PAT_699,Advanced Life Support,42,1490,968,522,623,Partial,False,True
+07/22/2025,PAT_700,Transport,19,688,350,338,635,Paid,True,True
+07/22/2025,PAT_701,Basic Life Support,18,876,493,383,806,Paid,True,True
+07/22/2025,PAT_702,Transport,30,820,463,357,778,Paid,False,True
+07/23/2025,PAT_703,Basic Life Support,20,900,516,384,857,Paid,True,True
+07/24/2025,PAT_704,Basic Life Support,17,864,436,428,733,Paid,True,True
+07/24/2025,PAT_705,Basic Life Support,25,960,546,414,845,Paid,True,True
+07/26/2025,PAT_706,Transport,25,760,438,322,721,Paid,True,True
+07/27/2025,PAT_707,Transport,11,592,321,271,543,Paid,True,True
+07/27/2025,PAT_708,Advanced Life Support,17,1214,711,503,1169,Paid,True,True
+07/28/2025,PAT_709,Transport,23,736,385,351,0,Unpaid,True,True
+07/29/2025,PAT_710,Basic Life Support,23,936,474,462,429,Partial,True,True
+07/30/2025,PAT_711,Basic Life Support,34,1060,614,446,947,Paid,True,True
+07/30/2025,PAT_712,Advanced Life Support,33,1400,772,628,596,Partial,True,True
+07/31/2025,PAT_713,Basic Life Support,42,1140,741,399,341,Partial,True,True
+07/31/2025,PAT_714,Basic Life Support,28,996,593,403,928,Paid,True,True
+07/31/2025,PAT_715,Basic Life Support,18,876,483,393,0,Unpaid,False,True
+08/03/2025,PAT_716,Advanced Life Support,38,1450,942,508,636,Partial,True,True
+08/03/2025,PAT_717,Basic Life Support,33,1050,603,447,468,Partial,True,True
+08/04/2025,PAT_718,Basic Life Support,23,936,508,428,887,Paid,True,True
+08/04/2025,PAT_719,Advanced Life Support,38,1450,942,508,1422,Paid,True,True
+08/05/2025,PAT_720,Transport,19,688,351,337,255,Partial,False,True
+08/05/2025,PAT_721,Basic Life Support,28,996,597,399,924,Paid,True,False
+08/05/2025,PAT_722,Basic Life Support,11,792,427,365,685,Paid,True,True
+08/06/2025,PAT_723,Basic Life Support,21,912,495,417,0,Unpaid,True,True
+08/06/2025,PAT_724,Advanced Life Support,22,1274,828,446,727,Partial,True,True
+08/07/2025,PAT_725,Transport,23,736,406,330,685,Paid,True,True
+08/07/2025,PAT_726,Advanced Life Support,20,1250,812,438,1223,Paid,True,True
+08/07/2025,PAT_727,Basic Life Support,43,1150,748,402,1074,Paid,True,True
+08/08/2025,PAT_728,Basic Life Support,16,852,441,411,717,Paid,True,True
+08/10/2025,PAT_729,Transport,40,920,472,448,0,Unpaid,True,True
+08/11/2025,PAT_730,Advanced Life Support,18,1226,646,580,1035,Paid,True,True
+08/11/2025,PAT_731,Transport,23,736,405,331,322,Partial,True,True
+08/11/2025,PAT_732,Basic Life Support,11,792,515,277,760,Paid,True,True
+08/12/2025,PAT_733,Transport,13,616,369,247,548,Paid,True,True
+08/12/2025,PAT_734,Basic Life Support,9,768,443,325,683,Paid,True,True
+08/12/2025,PAT_735,Basic Life Support,31,1030,577,453,928,Paid,True,True
+08/13/2025,PAT_736,Basic Life Support,17,864,468,396,799,Paid,True,False
+08/13/2025,PAT_737,Advanced Life Support,39,1460,745,715,1224,Paid,True,True
+08/13/2025,PAT_738,Basic Life Support,28,996,562,434,279,Partial,True,True
+08/15/2025,PAT_739,Basic Life Support,33,1050,540,510,959,Paid,True,True
+08/16/2025,PAT_740,Transport,13,616,359,257,205,Partial,True,True
+08/16/2025,PAT_741,Advanced Life Support,14,1178,692,486,1100,Paid,True,True
+08/17/2025,PAT_742,Advanced Life Support,36,1430,799,631,1289,Paid,True,True
+08/18/2025,PAT_743,Basic Life Support,41,1130,573,557,267,Partial,False,True
+08/22/2025,PAT_744,Basic Life Support,30,1020,542,478,476,Partial,True,False
+08/22/2025,PAT_745,Advanced Life Support,27,1334,867,467,699,Partial,False,True
+08/22/2025,PAT_746,Advanced Life Support,19,1238,739,499,1112,Paid,True,True
+08/24/2025,PAT_747,Advanced Life Support,15,1190,774,416,1101,Paid,True,True
+08/24/2025,PAT_748,Advanced Life Support,22,1274,745,529,0,Unpaid,True,True
+08/25/2025,PAT_749,Advanced Life Support,34,1410,845,565,1297,Paid,True,True
+08/25/2025,PAT_750,Advanced Life Support,22,1274,828,446,1198,Paid,True,True
+08/25/2025,PAT_751,Advanced Life Support,39,1460,768,692,1286,Paid,True,True
+08/26/2025,PAT_752,Transport,33,850,552,298,783,Paid,True,True
+08/26/2025,PAT_753,Advanced Life Support,41,1480,741,739,470,Partial,False,True
+08/27/2025,PAT_754,Advanced Life Support,40,1470,742,728,0,Unpaid,False,True
+08/27/2025,PAT_755,Advanced Life Support,12,1154,612,542,1057,Paid,True,True
+08/27/2025,PAT_756,Transport,40,920,501,419,0,Unpaid,True,True
+08/29/2025,PAT_757,Advanced Life Support,45,1520,988,532,446,Partial,True,True
+08/30/2025,PAT_758,Transport,20,700,403,297,616,Paid,True,True
+08/30/2025,PAT_759,Advanced Life Support,33,1400,755,645,1252,Paid,True,True
+08/31/2025,PAT_760,Advanced Life Support,25,1310,708,602,574,Partial,True,True
+09/02/2025,PAT_761,Basic Life Support,22,924,601,323,504,Partial,True,True
+09/03/2025,PAT_762,Advanced Life Support,24,1298,672,626,1206,Paid,True,True
+09/03/2025,PAT_763,Advanced Life Support,12,1154,750,404,1088,Paid,True,True
+09/04/2025,PAT_764,Advanced Life Support,19,1238,737,501,0,Unpaid,True,True
+09/04/2025,PAT_765,Basic Life Support,23,936,554,382,887,Paid,True,True
+09/05/2025,PAT_766,Advanced Life Support,36,1430,768,662,431,Partial,True,True
+09/05/2025,PAT_767,Advanced Life Support,15,1190,657,533,582,Partial,True,True
+09/05/2025,PAT_768,Transport,24,748,403,345,0,Unpaid,True,True
+09/06/2025,PAT_769,Transport,9,568,314,254,535,Paid,True,True
+09/07/2025,PAT_770,Basic Life Support,26,972,489,483,811,Paid,True,True
+09/07/2025,PAT_771,Advanced Life Support,8,1106,645,461,1047,Paid,True,True
+09/07/2025,PAT_772,Advanced Life Support,15,1190,651,539,1129,Paid,False,True
+09/08/2025,PAT_773,Advanced Life Support,24,1298,844,454,1182,Paid,True,True
+09/08/2025,PAT_774,Advanced Life Support,12,1154,590,564,975,Paid,False,True
+09/08/2025,PAT_775,Basic Life Support,13,816,465,351,749,Paid,True,True
+09/10/2025,PAT_776,Basic Life Support,29,1008,580,428,904,Paid,True,True
+09/11/2025,PAT_777,Advanced Life Support,20,1250,812,438,1182,Paid,True,True
+09/11/2025,PAT_778,Transport,19,688,400,288,646,Paid,True,True
+09/12/2025,PAT_779,Advanced Life Support,17,1214,789,425,706,Partial,True,True
+09/12/2025,PAT_780,Transport,16,652,374,278,609,Paid,True,True
+09/12/2025,PAT_781,Basic Life Support,31,1030,592,438,978,Paid,False,True
+09/13/2025,PAT_782,Advanced Life Support,27,1334,701,633,1160,Paid,True,True
+09/15/2025,PAT_783,Advanced Life Support,21,1262,731,531,0,Unpaid,True,True
+02/16/2024,PAT_784,Advanced Life Support,13,1166,583,583,981,Paid,True,True
+04/25/2025,PAT_785,Advanced Life Support,34,1410,877,533,1320,Paid,True,True
+01/14/2025,PAT_786,Advanced Life Support,30,1370,738,632,1214,Paid,True,True
+03/10/2025,PAT_787,Advanced Life Support,48,1550,836,714,1395,Paid,True,True
+05/10/2025,PAT_788,Transport,17,664,353,311,335,Partial,True,True
+08/12/2025,PAT_789,Basic Life Support,23,936,498,438,0,Unpaid,True,True
+11/22/2024,PAT_790,Advanced Life Support,28,1346,706,640,1142,Paid,True,True
+08/10/2024,PAT_791,Advanced Life Support,15,1190,774,416,1078,Paid,True,False
+05/28/2025,PAT_792,Transport,34,860,493,367,769,Paid,True,True
+08/12/2024,PAT_793,Advanced Life Support,35,1420,800,620,0,Unpaid,True,True
+03/02/2024,PAT_794,Basic Life Support,39,1110,679,431,0,Unpaid,True,True
+08/16/2024,PAT_795,Basic Life Support,13,816,479,337,776,Paid,True,True
+07/27/2025,PAT_796,Basic Life Support,15,840,423,417,735,Paid,True,True
+08/14/2024,PAT_797,Advanced Life Support,43,1500,857,643,1438,Paid,True,True
+07/05/2024,PAT_798,Advanced Life Support,46,1530,994,536,1441,Paid,True,True
+03/08/2024,PAT_799,Advanced Life Support,14,1178,718,460,1080,Paid,True,True
+04/25/2025,PAT_800,Basic Life Support,16,852,457,395,748,Paid,True,True
+07/25/2025,PAT_801,Advanced Life Support,15,1190,634,556,1045,Paid,True,True
+05/13/2024,PAT_802,Advanced Life Support,25,1310,852,458,1203,Paid,True,True
+06/27/2024,PAT_803,Transport,32,840,546,294,0,Unpaid,True,True
+02/02/2024,PAT_804,Transport,33,850,465,385,727,Paid,True,True
+02/20/2025,PAT_805,Advanced Life Support,36,1430,722,708,566,Partial,True,True
+01/07/2024,PAT_806,Basic Life Support,11,792,489,303,258,Partial,True,True
+07/11/2024,PAT_807,Advanced Life Support,17,1214,789,425,528,Partial,True,True
+03/23/2024,PAT_808,Transport,15,640,437,203,0,Unpaid,True,True
+02/12/2025,PAT_809,Advanced Life Support,19,1238,649,589,1086,Paid,True,True
+02/03/2024,PAT_810,Basic Life Support,25,960,593,367,0,Unpaid,True,True
+08/03/2025,PAT_811,Advanced Life Support,30,1370,794,576,1208,Paid,True,True
+09/04/2025,PAT_812,Basic Life Support,30,1020,551,469,941,Paid,True,True
+12/26/2024,PAT_813,Advanced Life Support,15,1190,774,416,1086,Paid,True,True
+04/09/2024,PAT_814,Transport,14,628,353,275,583,Paid,True,True
+01/14/2025,PAT_815,Transport,11,592,298,294,506,Paid,True,True
+01/23/2025,PAT_816,Transport,22,724,447,277,650,Paid,True,True
+09/20/2024,PAT_817,Basic Life Support,43,1150,618,532,1046,Paid,True,True
+08/31/2025,PAT_818,Transport,25,760,407,353,318,Partial,False,True
+06/21/2025,PAT_819,Advanced Life Support,25,1310,684,626,1177,Paid,True,True
+01/06/2025,PAT_820,Basic Life Support,40,1120,625,495,1048,Paid,True,True
+06/21/2024,PAT_821,Basic Life Support,18,876,569,307,799,Paid,True,True
+07/13/2024,PAT_822,Advanced Life Support,29,1358,698,660,534,Partial,True,True
+05/13/2025,PAT_823,Transport,20,700,396,304,637,Paid,True,True
+04/03/2024,PAT_824,Basic Life Support,25,960,591,369,0,Unpaid,True,True
+06/22/2024,PAT_825,Basic Life Support,30,1020,591,429,446,Partial,True,True
+10/22/2024,PAT_826,Advanced Life Support,20,1250,708,542,678,Partial,True,True
+02/25/2024,PAT_827,Basic Life Support,24,948,496,452,817,Paid,True,True
+10/22/2024,PAT_828,Transport,26,772,446,326,673,Paid,True,True
+08/10/2024,PAT_829,Advanced Life Support,28,1346,683,663,1135,Paid,True,True
+03/06/2025,PAT_830,Advanced Life Support,30,1370,935,435,1370,Paid,True,False
+12/23/2024,PAT_831,Transport,29,808,478,330,758,Paid,True,True
+05/13/2025,PAT_832,Advanced Life Support,25,1310,764,546,1187,Paid,True,True
+01/08/2025,PAT_833,Advanced Life Support,40,1470,735,735,1279,Paid,True,True
+02/21/2024,PAT_834,Transport,21,712,440,272,682,Paid,True,True
+09/08/2025,PAT_835,Advanced Life Support,29,1358,814,544,744,Partial,True,True
+08/28/2025,PAT_836,Transport,23,736,370,366,653,Paid,True,True
+04/08/2024,PAT_837,Advanced Life Support,35,1420,886,534,797,Partial,True,True
+04/26/2024,PAT_838,Transport,33,850,528,322,822,Paid,True,True
+03/17/2024,PAT_839,Advanced Life Support,14,1178,699,479,1084,Paid,True,True
+02/22/2024,PAT_840,Basic Life Support,47,1190,636,554,1099,Paid,True,True
+04/28/2024,PAT_841,Advanced Life Support,18,1226,837,389,1221,Paid,True,True
+11/16/2024,PAT_842,Advanced Life Support,20,1250,812,438,1145,Paid,True,True
+06/05/2024,PAT_843,Basic Life Support,33,1050,682,368,0,Unpaid,True,True
+05/30/2024,PAT_844,Transport,28,796,432,364,736,Paid,True,True
+07/25/2025,PAT_845,Basic Life Support,9,768,409,359,718,Paid,True,True
+11/27/2024,PAT_846,Transport,18,676,366,310,628,Paid,True,True
+03/24/2025,PAT_847,Advanced Life Support,28,1346,919,427,1334,Paid,True,True
+07/13/2024,PAT_848,Basic Life Support,20,900,522,378,820,Paid,True,True
+02/18/2024,PAT_849,Advanced Life Support,19,1238,623,615,0,Unpaid,True,True
+02/16/2024,PAT_850,Basic Life Support,9,768,428,340,708,Paid,True,True
+06/25/2025,PAT_851,Advanced Life Support,28,1346,726,620,1200,Paid,True,True
+01/11/2025,PAT_852,Basic Life Support,19,888,444,444,718,Paid,True,True
+08/22/2025,PAT_853,Advanced Life Support,37,1440,798,642,1262,Paid,True,True
+03/14/2025,PAT_854,Basic Life Support,11,792,473,319,0,Unpaid,True,True
+08/05/2025,PAT_855,Advanced Life Support,30,1370,812,558,0,Unpaid,True,True
+04/17/2025,PAT_856,Transport,13,616,371,245,569,Paid,True,True
+08/02/2024,PAT_857,Advanced Life Support,35,1420,821,599,0,Unpaid,True,True
+09/22/2024,PAT_858,Transport,25,760,400,360,311,Partial,True,True
+08/29/2024,PAT_859,Transport,20,700,359,341,605,Paid,False,True
+01/14/2025,PAT_860,Transport,15,640,329,311,532,Paid,True,True
+05/11/2025,PAT_861,Advanced Life Support,16,1202,618,584,1021,Paid,True,True
+01/27/2024,PAT_862,Advanced Life Support,40,1470,796,674,1333,Paid,True,True
+09/25/2024,PAT_863,Basic Life Support,21,912,468,444,824,Paid,True,True
+04/23/2025,PAT_864,Advanced Life Support,44,1510,797,713,529,Partial,False,True
+04/20/2024,PAT_865,Advanced Life Support,23,1286,878,408,1230,Paid,True,True
+09/05/2024,PAT_866,Transport,28,796,517,279,332,Partial,True,True
+11/24/2024,PAT_867,Transport,33,850,552,298,816,Paid,True,False
+08/10/2025,PAT_868,Advanced Life Support,14,1178,692,486,1071,Paid,True,True
+02/18/2025,PAT_869,Basic Life Support,11,792,421,371,693,Paid,True,True
+08/29/2024,PAT_870,Transport,21,712,391,321,631,Paid,True,True
+01/06/2024,PAT_871,Transport,26,772,392,380,644,Paid,False,True
+03/02/2025,PAT_872,Advanced Life Support,36,1430,880,550,517,Partial,True,True
+03/22/2024,PAT_873,Advanced Life Support,35,1420,794,626,1334,Paid,True,True
+07/27/2025,PAT_874,Advanced Life Support,31,1380,897,483,0,Unpaid,True,True
+03/13/2024,PAT_875,Advanced Life Support,6,1082,578,504,1033,Paid,True,True
+02/27/2024,PAT_876,Transport,22,724,383,341,370,Partial,False,True
+08/25/2024,PAT_877,Basic Life Support,28,996,596,400,914,Paid,True,True
+09/29/2024,PAT_878,Transport,24,748,388,360,679,Paid,True,False
+08/30/2024,PAT_879,Basic Life Support,39,1110,570,540,950,Paid,True,True
+10/06/2024,PAT_880,Advanced Life Support,36,1430,824,606,1321,Paid,True,True
+09/19/2024,PAT_881,Advanced Life Support,35,1420,848,572,1343,Paid,True,False
+06/21/2024,PAT_882,Advanced Life Support,28,1346,722,624,1266,Paid,True,True
+03/14/2025,PAT_883,Advanced Life Support,15,1190,630,560,1096,Paid,True,True
+04/17/2024,PAT_884,Advanced Life Support,12,1154,633,521,1022,Paid,True,True
+01/16/2024,PAT_885,Advanced Life Support,38,1450,812,638,405,Partial,False,True
+02/23/2024,PAT_886,Advanced Life Support,28,1346,676,670,1207,Paid,True,True
+05/05/2024,PAT_887,Advanced Life Support,15,1190,630,560,1074,Paid,True,True
+07/06/2025,PAT_888,Advanced Life Support,17,1214,728,486,702,Partial,True,True
+06/23/2025,PAT_889,Basic Life Support,50,1220,793,427,1157,Paid,True,True
+08/08/2025,PAT_890,Advanced Life Support,27,1334,727,607,1247,Paid,True,True
+06/22/2025,PAT_891,Advanced Life Support,29,1358,754,604,1288,Paid,True,True
+10/13/2024,PAT_892,Transport,12,604,304,300,549,Paid,True,True
+03/01/2024,PAT_893,Basic Life Support,24,948,509,439,855,Paid,True,True
+04/14/2025,PAT_894,Advanced Life Support,15,1190,654,536,1096,Paid,True,True
+06/06/2024,PAT_895,Advanced Life Support,11,1142,742,400,1055,Paid,True,True
+07/10/2025,PAT_896,Advanced Life Support,9,1118,625,493,1046,Paid,True,True
+06/15/2025,PAT_897,Basic Life Support,18,876,448,428,275,Partial,True,True
+08/31/2024,PAT_898,Advanced Life Support,23,1286,836,450,0,Unpaid,True,True
+07/14/2024,PAT_899,Advanced Life Support,33,1400,833,567,377,Partial,True,True
+05/01/2025,PAT_900,Basic Life Support,21,912,517,395,311,Partial,True,True
+12/14/2024,PAT_901,Basic Life Support,40,1120,650,470,1074,Paid,True,True
+05/23/2025,PAT_902,Advanced Life Support,32,1390,904,486,1361,Paid,True,True
+09/08/2025,PAT_903,Basic Life Support,13,816,530,286,769,Paid,True,True
+04/16/2024,PAT_904,Transport,7,544,290,254,497,Paid,True,True
+06/06/2024,PAT_905,Basic Life Support,24,948,536,412,520,Partial,True,True
+11/20/2024,PAT_906,Transport,19,688,363,325,598,Paid,True,True
+12/06/2024,PAT_907,Advanced Life Support,32,1390,751,639,1200,Paid,True,True
+07/19/2025,PAT_908,Advanced Life Support,12,1154,634,520,0,Unpaid,True,True
+07/17/2025,PAT_909,Advanced Life Support,12,1154,639,515,1056,Paid,True,True
+12/24/2024,PAT_910,Advanced Life Support,14,1178,638,540,1041,Paid,True,True
+10/01/2024,PAT_911,Transport,33,850,500,350,279,Partial,True,True
+09/11/2024,PAT_912,Advanced Life Support,38,1450,817,633,1355,Paid,True,True
+01/06/2024,PAT_913,Advanced Life Support,25,1310,668,642,551,Partial,True,True
+02/13/2025,PAT_914,Advanced Life Support,49,1560,963,597,1476,Paid,True,True
+12/15/2024,PAT_915,Advanced Life Support,18,1226,653,573,597,Partial,True,True
+03/19/2024,PAT_916,Basic Life Support,25,960,530,430,856,Paid,True,True
+04/18/2024,PAT_917,Advanced Life Support,21,1262,861,401,1235,Paid,True,True
+09/12/2025,PAT_918,Advanced Life Support,19,1238,627,611,303,Partial,False,True
+06/16/2024,PAT_919,Advanced Life Support,19,1238,656,582,1055,Paid,True,True
+05/12/2025,PAT_920,Basic Life Support,29,1008,514,494,887,Paid,True,False
+07/25/2024,PAT_921,Advanced Life Support,25,1310,687,623,1189,Paid,True,True
+12/12/2024,PAT_922,Advanced Life Support,26,1322,663,659,1210,Paid,True,True
+06/14/2025,PAT_923,Advanced Life Support,17,1214,700,514,1090,Paid,True,True
+05/22/2025,PAT_924,Advanced Life Support,23,1286,725,561,1132,Paid,True,True
+06/20/2025,PAT_925,Basic Life Support,18,876,510,366,0,Unpaid,True,True
+05/06/2025,PAT_926,Basic Life Support,15,840,452,388,739,Paid,True,True
+02/22/2025,PAT_927,Advanced Life Support,28,1346,761,585,1217,Paid,True,True
+08/05/2025,PAT_928,Advanced Life Support,22,1274,759,515,1128,Paid,True,True
+04/07/2025,PAT_929,Basic Life Support,29,1008,688,320,992,Paid,True,True
+05/04/2025,PAT_930,Advanced Life Support,17,1214,789,425,616,Partial,True,False
+11/10/2024,PAT_931,Advanced Life Support,22,1274,828,446,1248,Paid,True,True
+01/07/2024,PAT_932,Advanced Life Support,45,1520,939,581,1384,Paid,True,True
+01/12/2024,PAT_933,Basic Life Support,21,912,563,349,866,Paid,False,True
+02/09/2025,PAT_934,Advanced Life Support,13,1166,583,583,0,Unpaid,True,False
+02/26/2025,PAT_935,Advanced Life Support,16,1202,618,584,997,Paid,True,True
+04/02/2024,PAT_936,Basic Life Support,31,1030,596,434,934,Paid,True,True
+11/05/2024,PAT_937,Advanced Life Support,32,1390,715,675,0,Unpaid,True,True
+05/16/2025,PAT_938,Advanced Life Support,16,1202,781,421,1089,Paid,True,True
+05/16/2024,PAT_939,Advanced Life Support,30,1370,771,599,682,Partial,True,True
+09/10/2025,PAT_940,Advanced Life Support,35,1420,722,698,468,Partial,False,True
+05/09/2025,PAT_941,Transport,42,940,531,409,0,Unpaid,True,True
+03/25/2025,PAT_942,Advanced Life Support,12,1154,655,499,1118,Paid,True,True
+05/23/2025,PAT_943,Advanced Life Support,26,1322,717,605,1204,Paid,True,True
+11/13/2024,PAT_944,Basic Life Support,39,1110,596,514,998,Paid,True,True
+02/01/2025,PAT_945,Basic Life Support,34,1060,655,405,0,Unpaid,True,True
+07/22/2024,PAT_946,Advanced Life Support,30,1370,725,645,1200,Paid,True,True
+05/05/2025,PAT_947,Advanced Life Support,25,1310,852,458,1282,Paid,True,True
+08/10/2025,PAT_948,Basic Life Support,33,1050,567,483,989,Paid,True,True
+06/02/2024,PAT_949,Advanced Life Support,13,1166,673,493,1012,Paid,True,True
+01/06/2024,PAT_950,Advanced Life Support,10,1130,698,432,1028,Paid,True,True
+04/22/2025,PAT_951,Basic Life Support,30,1020,594,426,963,Paid,True,True
+06/25/2024,PAT_952,Advanced Life Support,22,1274,730,544,697,Partial,True,True
+06/25/2025,PAT_953,Basic Life Support,20,900,536,364,804,Paid,True,True
+11/29/2024,PAT_954,Basic Life Support,34,1060,597,463,979,Paid,True,True
+04/01/2024,PAT_955,Advanced Life Support,27,1334,764,570,1234,Paid,True,True
+06/17/2024,PAT_956,Advanced Life Support,14,1178,658,520,1056,Paid,True,True
+04/23/2024,PAT_957,Transport,31,830,488,342,387,Partial,True,True
+07/16/2025,PAT_958,Basic Life Support,38,1100,638,462,454,Partial,True,False
+11/03/2024,PAT_959,Advanced Life Support,27,1334,794,540,434,Partial,True,True
+09/09/2024,PAT_960,Advanced Life Support,28,1346,679,667,439,Partial,True,True
+01/10/2024,PAT_961,Advanced Life Support,35,1420,710,710,1253,Paid,True,True
+01/06/2025,PAT_962,Basic Life Support,42,1140,576,564,963,Paid,True,True
+11/27/2024,PAT_963,Advanced Life Support,38,1450,790,660,0,Unpaid,True,True
+01/09/2025,PAT_964,Advanced Life Support,12,1154,713,441,303,Partial,True,True
+03/02/2024,PAT_965,Basic Life Support,35,1070,627,443,961,Paid,True,True
+09/16/2024,PAT_966,Basic Life Support,19,888,526,362,800,Paid,True,True
+04/11/2025,PAT_967,Basic Life Support,26,972,607,365,930,Paid,True,True
+11/25/2024,PAT_968,Transport,29,808,432,376,743,Paid,True,True
+05/25/2025,PAT_969,Advanced Life Support,22,1274,730,544,1188,Paid,True,True
+07/27/2024,PAT_970,Advanced Life Support,40,1470,787,683,393,Partial,True,True
+11/27/2024,PAT_971,Basic Life Support,12,804,473,331,715,Paid,True,True
+03/13/2024,PAT_972,Advanced Life Support,13,1166,668,498,1030,Paid,False,True
+10/01/2024,PAT_973,Advanced Life Support,14,1178,625,553,1109,Paid,False,True
+07/27/2025,PAT_974,Advanced Life Support,16,1202,717,485,1060,Paid,True,True
+04/29/2024,PAT_975,Advanced Life Support,14,1178,804,374,0,Unpaid,True,True
+05/11/2025,PAT_976,Basic Life Support,25,960,534,426,882,Paid,True,True
+07/01/2024,PAT_977,Advanced Life Support,15,1190,619,571,334,Partial,False,True
+08/13/2024,PAT_978,Transport,38,900,507,393,802,Paid,False,True
+06/03/2025,PAT_979,Transport,31,830,430,400,0,Unpaid,True,True
+02/27/2025,PAT_980,Advanced Life Support,41,1480,781,699,1320,Paid,True,True
+08/02/2024,PAT_981,Advanced Life Support,36,1430,780,650,451,Partial,True,True
+05/31/2024,PAT_982,Advanced Life Support,26,1322,744,578,442,Partial,True,True
+10/29/2024,PAT_983,Advanced Life Support,26,1322,758,564,1211,Paid,False,True
+06/02/2024,PAT_984,Advanced Life Support,14,1178,660,518,348,Partial,True,False
+06/23/2025,PAT_985,Advanced Life Support,18,1226,722,504,1170,Paid,True,True
+05/03/2024,PAT_986,Basic Life Support,28,996,523,473,887,Paid,True,True
+05/22/2024,PAT_987,Basic Life Support,22,924,525,399,858,Paid,True,True
+02/20/2024,PAT_988,Transport,27,784,399,385,697,Paid,True,True
+09/11/2025,PAT_989,Basic Life Support,27,984,548,436,376,Partial,True,True
+09/30/2024,PAT_990,Advanced Life Support,20,1250,812,438,1216,Paid,True,True
+07/27/2024,PAT_991,Basic Life Support,35,1070,696,374,999,Paid,True,False
+05/14/2024,PAT_992,Advanced Life Support,33,1400,713,687,1302,Paid,True,False
+03/01/2024,PAT_993,Basic Life Support,30,1020,696,324,0,Unpaid,True,True
+05/30/2025,PAT_994,Advanced Life Support,43,1500,975,525,1461,Paid,True,True
+07/08/2024,PAT_995,Basic Life Support,24,948,547,401,829,Paid,False,True
+06/05/2024,PAT_996,Basic Life Support,30,1020,521,499,898,Paid,True,True
+03/12/2025,PAT_997,Advanced Life Support,19,1238,662,576,1153,Paid,True,True
+09/28/2024,PAT_998,Advanced Life Support,25,1310,731,579,328,Partial,True,True
+04/18/2025,PAT_999,Basic Life Support,39,1110,758,352,1082,Paid,True,True

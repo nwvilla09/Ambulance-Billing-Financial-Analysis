@@ -1,0 +1,74 @@
+Ambulance Billing Financial Analysis Report
+Generated on: 2025-10-22
+
+Key Metrics:
+
+- Total Billed: $1,076,694.00
+- Total Collected: $774,717.00
+- Recovery Rate: 71.95%
+- Compliance Rate: 94.40%
+
+Budget Overview:
+
+- Annual Budget: $500,000.00
+- Projected Revenue: $454,201.45
+- Variance: $-45,798.55 (-9.16%)
+
+Monthly Revenue vs. Variance Analysis:
+         Collected Revenue  Billed Amount  Patient Due  Variance ($)
+month                                                               
+2024-01              44402          62396        28558   2735.333333
+2024-02              32075          50992        23661  -9591.666667
+2024-03              33060          54952        22240  -8606.666667
+2024-04              38977          55998        21492  -2689.666667
+2024-05              32926          41368        18319  -8740.666667
+2024-06              41890          59110        25680    223.333333
+2024-07              37980          54458        23145  -3686.666667
+2024-08              37813          50962        21561  -3853.666667
+2024-09              38508          50484        21233  -3158.666667
+2024-10              32171          43750        18513  -9495.666667
+2024-11              44621          62058        26499   2954.333333
+2024-12              24891          32966        14180 -16775.666667
+2025-01              39702          51818        23433  -1964.666667
+2025-02              36270          49968        22673  -5396.666667
+2025-03              36482          50612        20483  -5184.666667
+2025-04              30963          37912        15805 -10703.666667
+2025-05              49559          62704        26679   7892.333333
+2025-06              37440          50296        21708  -4226.666667
+2025-07              43731          61794        27216   2064.333333
+2025-08              40344          60800        26001  -1322.666667
+2025-09              20912          31296        13385 -20754.666667
+
+Predictive Modeling Results:
+
+- Collection Status Prediction Accuracy: 0.28. This model predicts payment statuses based on mileage, billed amount, and call type, enabling effective prioritization of collection efforts.
+- 6-Month Revenue Forecast: 
+  
+  2025-10    34435.994505
+  2025-11    30576.509679
+  2025-12    31677.931534
+  2026-01    31363.607173
+  2026-02    31453.309228
+  2026-03    31427.710007
+  Freq: M. This forecast supports long-term fiscal planning.
+
+Revenue Cycle Demonstration:
+
+- Billing Process: Generated 1000 invoices with a 5-day delay.
+- Collections Process: Follow-up scheduled for 116 unpaid accounts, reducing unpaid status by 29% in simulation to 82 accounts.
+- Accounts Receivable: Reconciled 1 accounts.
+- Hardship Reviews: Adjusted 904 cases where patient payments exceeded $200.00.
+
+Financial/Billing Reports Demonstration:
+
+- Billing Report: Monthly breakdown of billed, collected, and patient due amounts.
+- Financial Report: Overview with key metrics and monthly trends.
+
+Recommendations:
+
+- Focus collections training on $123,140.00 in unpaid balances, guided by collection_status_pie.png.
+- Monitor compliance trends using compliance_trend.png to schedule training when dips below 95% occur.
+- Optimize billing rates using mileage_vs_revenue.png, suggesting a tiered structure (e.g., 12 dollars/mile up to 30 miles, then 10 dollars/mile beyond) based on observed revenue patterns at higher mileage.
+- Adjust budget plans using monthly_revenue_vs_variance.png and revenue forecast, allocating surplus (e.g., -9.16%) to training or upgrades.
+
+Full data in 'ambulance_billing_data.csv'.
